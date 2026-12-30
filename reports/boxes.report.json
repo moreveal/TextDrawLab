@@ -1,0 +1,3471 @@
+{
+  "layers": [
+    {
+      "id": 0,
+      "pos": [
+        58.0,
+        45.0
+      ],
+      "rect": [
+        58.0,
+        45.0,
+        68.0,
+        55.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        45,
+        68,
+        54
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[0]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        28.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 1,
+      "pos": [
+        78.0,
+        45.0
+      ],
+      "rect": [
+        78.0,
+        45.0,
+        88.0,
+        55.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        78,
+        45,
+        88,
+        54
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[1]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        39.0,
+        28.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 2,
+      "pos": [
+        98.0,
+        45.0
+      ],
+      "rect": [
+        98.0,
+        45.0,
+        108.0,
+        55.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        98,
+        45,
+        108,
+        54
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[2]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        49.0,
+        28.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 3,
+      "pos": [
+        68.0,
+        55.0
+      ],
+      "rect": [
+        68.0,
+        55.0,
+        78.0,
+        65.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        68,
+        55,
+        78,
+        65
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[3]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        34.0,
+        34.22222137451172
+      ],
+      "selectable": false
+    },
+    {
+      "id": 4,
+      "pos": [
+        88.0,
+        55.0
+      ],
+      "rect": [
+        88.0,
+        55.0,
+        98.0,
+        65.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        88,
+        55,
+        98,
+        65
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[4]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        44.0,
+        34.22222137451172
+      ],
+      "selectable": false
+    },
+    {
+      "id": 5,
+      "pos": [
+        58.0,
+        64.99999237060547
+      ],
+      "rect": [
+        58.0,
+        64.99999237060547,
+        68.0,
+        74.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        64,
+        68,
+        74
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[5]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        40.44443893432617
+      ],
+      "selectable": false
+    },
+    {
+      "id": 6,
+      "pos": [
+        78.0,
+        64.99999237060547
+      ],
+      "rect": [
+        78.0,
+        64.99999237060547,
+        88.0,
+        74.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        78,
+        64,
+        88,
+        74
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[6]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        39.0,
+        40.44443893432617
+      ],
+      "selectable": false
+    },
+    {
+      "id": 7,
+      "pos": [
+        98.0,
+        64.99999237060547
+      ],
+      "rect": [
+        98.0,
+        64.99999237060547,
+        108.0,
+        74.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        98,
+        64,
+        108,
+        74
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[7]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        49.0,
+        40.44443893432617
+      ],
+      "selectable": false
+    },
+    {
+      "id": 8,
+      "pos": [
+        129.0,
+        42.79241943359375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          129.0,
+          42.79241943359375,
+          12
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        129,
+        42,
+        1280,
+        222
+      ],
+      "text": "BOX GEOMETRY",
+      "bytes": 12,
+      "resolved": "BOX GEOMETRY",
+      "name": "TDL_Text[8]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        64.5,
+        26.62640953063965
+      ],
+      "selectable": false
+    },
+    {
+      "id": 9,
+      "pos": [
+        1222.0,
+        42.79241943359375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          867.0090942382812,
+          42.79241943359375,
+          31
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        2444,
+        42,
+        1222,
+        222
+      ],
+      "text": "ALIGNMENT   /   ZERO   /   SIGN",
+      "bytes": 31,
+      "resolved": "ALIGNMENT   /   ZERO   /   SIGN",
+      "name": "TDL_Text[9]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        611.0,
+        26.62640953063965
+      ],
+      "selectable": false
+    },
+    {
+      "id": 10,
+      "pos": [
+        58.0,
+        99.0
+      ],
+      "rect": [
+        58.0,
+        99.0,
+        1222.0,
+        100.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        99,
+        1222,
+        100
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[10]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        61.599998474121094
+      ],
+      "selectable": false
+    },
+    {
+      "id": 11,
+      "pos": [
+        62.5,
+        145.625
+      ],
+      "rect": [
+        58.5,
+        141.625,
+        748.75,
+        181.71763610839844
+      ],
+      "lines": [
+        [
+          62.5,
+          145.625,
+          12
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        62,
+        145,
+        744,
+        198
+      ],
+      "text": "Ocean Sprint",
+      "bytes": 12,
+      "resolved": "Ocean Sprint",
+      "name": "TDL_Text[11]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        31.25,
+        90.6111068725586
+      ],
+      "selectable": false
+    },
+    {
+      "id": 12,
+      "pos": [
+        847.0,
+        143.991455078125
+      ],
+      "rect": null,
+      "lines": [
+        [
+          847.0,
+          143.991455078125,
+          2
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        847,
+        143,
+        1280,
+        323
+      ],
+      "text": "00",
+      "bytes": 2,
+      "resolved": "00",
+      "name": "TDL_Text[12]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        423.5,
+        89.5947036743164
+      ],
+      "selectable": false
+    },
+    {
+      "id": 13,
+      "pos": [
+        961.0,
+        143.4056396484375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          961.0,
+          143.4056396484375,
+          7
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        961,
+        143,
+        1280,
+        323
+      ],
+      "text": "DEFAULT",
+      "bytes": 7,
+      "resolved": "DEFAULT",
+      "name": "TDL_Text[13]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        480.5,
+        89.23018646240234
+      ],
+      "selectable": false
+    },
+    {
+      "id": 14,
+      "pos": [
+        62.5,
+        203.625
+      ],
+      "rect": [
+        58.5,
+        199.625,
+        748.75,
+        239.71763610839844
+      ],
+      "lines": [
+        [
+          62.5,
+          203.625,
+          12
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        62,
+        203,
+        744,
+        256
+      ],
+      "text": "Ocean Sprint",
+      "bytes": 12,
+      "resolved": "Ocean Sprint",
+      "name": "TDL_Text[14]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        31.25,
+        126.69999694824219
+      ],
+      "selectable": false
+    },
+    {
+      "id": 15,
+      "pos": [
+        847.0,
+        201.991455078125
+      ],
+      "rect": null,
+      "lines": [
+        [
+          847.0,
+          201.991455078125,
+          2
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        847,
+        201,
+        1280,
+        381
+      ],
+      "text": "01",
+      "bytes": 2,
+      "resolved": "01",
+      "name": "TDL_Text[15]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        423.5,
+        125.68357849121094
+      ],
+      "selectable": false
+    },
+    {
+      "id": 16,
+      "pos": [
+        961.0,
+        201.4056396484375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          961.0,
+          201.4056396484375,
+          4
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        961,
+        201,
+        1280,
+        381
+      ],
+      "text": "LEFT",
+      "bytes": 4,
+      "resolved": "LEFT",
+      "name": "TDL_Text[16]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        480.5,
+        125.31907653808594
+      ],
+      "selectable": false
+    },
+    {
+      "id": 17,
+      "pos": [
+        403.75,
+        261.6249694824219
+      ],
+      "rect": [
+        58.625,
+        257.6249694824219,
+        748.875,
+        297.71759033203125
+      ],
+      "lines": [
+        [
+          291.9499816894531,
+          261.6249694824219,
+          12
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        62,
+        261,
+        744,
+        314
+      ],
+      "text": "Ocean Sprint",
+      "bytes": 12,
+      "resolved": "Ocean Sprint",
+      "name": "TDL_Text[17]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        201.875,
+        162.7888946533203
+      ],
+      "selectable": false
+    },
+    {
+      "id": 18,
+      "pos": [
+        847.0,
+        259.9914245605469
+      ],
+      "rect": null,
+      "lines": [
+        [
+          847.0,
+          259.9914245605469,
+          2
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        847,
+        259,
+        1280,
+        439
+      ],
+      "text": "02",
+      "bytes": 2,
+      "resolved": "02",
+      "name": "TDL_Text[18]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        423.5,
+        161.77247619628906
+      ],
+      "selectable": false
+    },
+    {
+      "id": 19,
+      "pos": [
+        961.0,
+        259.4056396484375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          961.0,
+          259.4056396484375,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        961,
+        259,
+        1280,
+        439
+      ],
+      "text": "CENTER",
+      "bytes": 6,
+      "resolved": "CENTER",
+      "name": "TDL_Text[19]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        480.5,
+        161.40797424316406
+      ],
+      "selectable": false
+    },
+    {
+      "id": 20,
+      "pos": [
+        744.5,
+        319.6249694824219
+      ],
+      "rect": [
+        -4.0,
+        315.6249694824219,
+        748.5,
+        355.71759033203125
+      ],
+      "lines": [
+        [
+          520.8999633789062,
+          319.6249694824219,
+          12
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        1424,
+        319,
+        744,
+        372
+      ],
+      "text": "Ocean Sprint",
+      "bytes": 12,
+      "resolved": "Ocean Sprint",
+      "name": "TDL_Text[20]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        372.25,
+        198.87777709960938
+      ],
+      "selectable": false
+    },
+    {
+      "id": 21,
+      "pos": [
+        847.0,
+        317.991455078125
+      ],
+      "rect": null,
+      "lines": [
+        [
+          847.0,
+          317.991455078125,
+          2
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        847,
+        317,
+        1280,
+        497
+      ],
+      "text": "03",
+      "bytes": 2,
+      "resolved": "03",
+      "name": "TDL_Text[21]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        423.5,
+        197.86135864257812
+      ],
+      "selectable": false
+    },
+    {
+      "id": 22,
+      "pos": [
+        961.0,
+        317.4056396484375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          961.0,
+          317.4056396484375,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        961,
+        317,
+        1280,
+        497
+      ],
+      "text": "RIGHT",
+      "bytes": 5,
+      "resolved": "RIGHT",
+      "name": "TDL_Text[22]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        480.5,
+        197.49685668945312
+      ],
+      "selectable": false
+    },
+    {
+      "id": 23,
+      "pos": [
+        58.0,
+        392.0000305175781
+      ],
+      "rect": [
+        58.0,
+        392.0000305175781,
+        1222.0,
+        394.0000305175781
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        392,
+        1222,
+        394
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[23]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        243.91111755371094
+      ],
+      "selectable": false
+    },
+    {
+      "id": 24,
+      "pos": [
+        203.5,
+        421.8050537109375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          146.40499877929688,
+          421.8050537109375,
+          8
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        113,
+        421,
+        293,
+        1701
+      ],
+      "text": "LETTER X",
+      "bytes": 8,
+      "resolved": "LETTER X",
+      "name": "TDL_Text[24]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        101.75,
+        262.45648193359375
+      ],
+      "selectable": false
+    },
+    {
+      "id": 25,
+      "pos": [
+        203.5,
+        491.08282470703125
+      ],
+      "rect": [
+        93.0,
+        487.08282470703125,
+        314.0,
+        527.1754760742188
+      ],
+      "lines": [
+        [
+          254.5625,
+          491.08282470703125,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        97,
+        491,
+        310,
+        544
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[25]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        101.75,
+        305.5626525878906
+      ],
+      "selectable": true
+    },
+    {
+      "id": 26,
+      "pos": [
+        203.5,
+        539.6181030273438
+      ],
+      "rect": null,
+      "lines": [
+        [
+          161.81781005859375,
+          539.6181030273438,
+          7
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        113,
+        539,
+        293,
+        1819
+      ],
+      "text": "-0.5375",
+      "bytes": 7,
+      "resolved": "-0.5375",
+      "name": "TDL_Text[26]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        101.75,
+        335.76239013671875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 27,
+      "pos": [
+        203.5,
+        595.082763671875
+      ],
+      "rect": [
+        93.0,
+        591.082763671875,
+        314.0,
+        631.1754150390625
+      ],
+      "lines": [
+        [
+          203.5,
+          595.082763671875,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        97,
+        595,
+        310,
+        648
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[27]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        101.75,
+        370.27374267578125
+      ],
+      "selectable": true
+    },
+    {
+      "id": 28,
+      "pos": [
+        203.5,
+        643.6181640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          196.2917938232422,
+          643.6181640625,
+          1
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        113,
+        643,
+        293,
+        1923
+      ],
+      "text": "0",
+      "bytes": 1,
+      "resolved": "0",
+      "name": "TDL_Text[28]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        101.75,
+        400.4735107421875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 29,
+      "pos": [
+        494.5,
+        421.8050537109375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          437.70550537109375,
+          421.8050537109375,
+          8
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        404,
+        421,
+        584,
+        1701
+      ],
+      "text": "LETTER Y",
+      "bytes": 8,
+      "resolved": "LETTER Y",
+      "name": "TDL_Text[29]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        247.25,
+        262.45648193359375
+      ],
+      "selectable": false
+    },
+    {
+      "id": 30,
+      "pos": [
+        348.5,
+        425.0
+      ],
+      "rect": [
+        348.5,
+        425.0,
+        350.5,
+        663.9999389648438
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        348,
+        425,
+        350,
+        664
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[30]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        174.25,
+        264.4444274902344
+      ],
+      "selectable": false
+    },
+    {
+      "id": 31,
+      "pos": [
+        494.5,
+        525.9171752929688
+      ],
+      "rect": [
+        384.0,
+        521.9171752929688,
+        605.0,
+        497.82452392578125
+      ],
+      "lines": [
+        [
+          443.4375,
+          525.9171752929688,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        388,
+        525,
+        601,
+        579
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[31]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        247.25,
+        327.23736572265625
+      ],
+      "selectable": true
+    },
+    {
+      "id": 32,
+      "pos": [
+        494.5,
+        539.6181030273438
+      ],
+      "rect": null,
+      "lines": [
+        [
+          449.0570068359375,
+          539.6181030273438,
+          8
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        404,
+        539,
+        584,
+        1819
+      ],
+      "text": "-2.21875",
+      "bytes": 8,
+      "resolved": "-2.21875",
+      "name": "TDL_Text[32]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        247.25,
+        335.76239013671875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 33,
+      "pos": [
+        494.5,
+        612.5
+      ],
+      "rect": [
+        384.0,
+        608.5,
+        605.0,
+        616.5
+      ],
+      "lines": [
+        [
+          443.4375,
+          612.5,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        388,
+        612,
+        601,
+        665
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[33]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        247.25,
+        381.1111145019531
+      ],
+      "selectable": true
+    },
+    {
+      "id": 34,
+      "pos": [
+        494.5,
+        643.6181640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          487.29180908203125,
+          643.6181640625,
+          1
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        404,
+        643,
+        584,
+        1923
+      ],
+      "text": "0",
+      "bytes": 1,
+      "resolved": "0",
+      "name": "TDL_Text[34]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        247.25,
+        400.4735107421875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 35,
+      "pos": [
+        785.5,
+        421.8050537109375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          746.7354736328125,
+          421.8050537109375,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        695,
+        421,
+        875,
+        1701
+      ],
+      "text": "SIZE X",
+      "bytes": 6,
+      "resolved": "SIZE X",
+      "name": "TDL_Text[35]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        392.75,
+        262.45648193359375
+      ],
+      "selectable": false
+    },
+    {
+      "id": 36,
+      "pos": [
+        639.5,
+        425.0
+      ],
+      "rect": [
+        639.5,
+        425.0,
+        641.5,
+        663.9999389648438
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        639,
+        425,
+        641,
+        664
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[36]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        319.75,
+        264.4444274902344
+      ],
+      "selectable": false
+    },
+    {
+      "id": 37,
+      "pos": [
+        785.5,
+        491.08282470703125
+      ],
+      "rect": [
+        675.0,
+        487.08282470703125,
+        896.0,
+        527.1754760742188
+      ],
+      "lines": [
+        [
+          734.4375,
+          491.08282470703125,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        679,
+        491,
+        892,
+        437
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[37]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        392.75,
+        305.5626525878906
+      ],
+      "selectable": true
+    },
+    {
+      "id": 38,
+      "pos": [
+        785.5,
+        539.6181030273438
+      ],
+      "rect": null,
+      "lines": [
+        [
+          744.444580078125,
+          539.6181030273438,
+          7
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        695,
+        539,
+        875,
+        1819
+      ],
+      "text": "-26.625",
+      "bytes": 7,
+      "resolved": "-26.625",
+      "name": "TDL_Text[38]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        392.75,
+        335.76239013671875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 39,
+      "pos": [
+        785.5,
+        595.082763671875
+      ],
+      "rect": [
+        675.0,
+        591.082763671875,
+        896.0,
+        631.1754150390625
+      ],
+      "lines": [
+        [
+          734.4375,
+          595.082763671875,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        679,
+        595,
+        892,
+        595
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[39]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        392.75,
+        370.27374267578125
+      ],
+      "selectable": true
+    },
+    {
+      "id": 40,
+      "pos": [
+        785.5,
+        643.6181640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          778.2918090820312,
+          643.6181640625,
+          1
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        695,
+        643,
+        875,
+        1923
+      ],
+      "text": "0",
+      "bytes": 1,
+      "resolved": "0",
+      "name": "TDL_Text[40]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        392.75,
+        400.4735107421875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 41,
+      "pos": [
+        1076.5,
+        421.8050537109375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          1038.0360107421875,
+          421.8050537109375,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        986,
+        421,
+        1166,
+        1701
+      ],
+      "text": "SIZE Y",
+      "bytes": 6,
+      "resolved": "SIZE Y",
+      "name": "TDL_Text[41]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        538.25,
+        262.45648193359375
+      ],
+      "selectable": false
+    },
+    {
+      "id": 42,
+      "pos": [
+        930.5,
+        425.0
+      ],
+      "rect": [
+        930.5,
+        425.0,
+        932.5,
+        663.9999389648438
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        930,
+        425,
+        932,
+        664
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[42]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        465.25,
+        264.4444274902344
+      ],
+      "selectable": false
+    },
+    {
+      "id": 43,
+      "pos": [
+        1076.5,
+        491.08282470703125
+      ],
+      "rect": [
+        1179.0,
+        487.08282470703125,
+        974.0,
+        527.1754760742188
+      ],
+      "lines": [
+        [
+          1025.4375,
+          491.08282470703125,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        1183,
+        491,
+        970,
+        544
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[43]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        538.25,
+        305.5626525878906
+      ],
+      "selectable": true
+    },
+    {
+      "id": 44,
+      "pos": [
+        1076.5,
+        539.6181030273438
+      ],
+      "rect": null,
+      "lines": [
+        [
+          1043.279541015625,
+          539.6181030273438,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        986,
+        539,
+        1166,
+        1819
+      ],
+      "text": "-106.5",
+      "bytes": 6,
+      "resolved": "-106.5",
+      "name": "TDL_Text[44]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        538.25,
+        335.76239013671875
+      ],
+      "selectable": false
+    },
+    {
+      "id": 45,
+      "pos": [
+        1076.5,
+        595.082763671875
+      ],
+      "rect": [
+        1072.5,
+        591.082763671875,
+        1080.5,
+        631.1754150390625
+      ],
+      "lines": [
+        [
+          1025.4375,
+          595.082763671875,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        1076,
+        595,
+        1076,
+        648
+      ],
+      "text": "Sprint",
+      "bytes": 6,
+      "resolved": "Sprint",
+      "name": "TDL_Text[45]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        538.25,
+        370.27374267578125
+      ],
+      "selectable": true
+    },
+    {
+      "id": 46,
+      "pos": [
+        1076.5,
+        643.6181640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          1069.291748046875,
+          643.6181640625,
+          1
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        986,
+        643,
+        1166,
+        1923
+      ],
+      "text": "0",
+      "bytes": 1,
+      "resolved": "0",
+      "name": "TDL_Text[46]",
+      "scope": "global",
+      "font": 1,
+      "inputXY": [
+        538.25,
+        400.4735107421875
+      ],
+      "selectable": false
+    }
+  ],
+  "near": 0.29999998211860657,
+  "missing": [],
+  "ms": 23.05,
+  "adapter": "NVIDIA GeForce RTX 5070",
+  "batches": 41,
+  "quads": 233,
+  "previewWarnings": [],
+  "totalMs": 31.29,
+  "warnings": [],
+  "ok": true,
+  "png": "reports/boxes.png",
+  "report": "reports/boxes.report.json",
+  "width": 1280,
+  "height": 720,
+  "channels": "RGB",
+  "counts": {
+    "total": 47,
+    "visible": 47,
+    "globalTD": 47,
+    "playerTD": 0,
+    "textures": 13
+  },
+  "pixelSHA256": "fb15c1836b6b8b28b4fc9f69c29328f07d9684163b64b676f4a2ff6f18c41ca9",
+  "id": "boxes",
+  "elapsedMs": 84.4,
+  "game": "$TDLAB_GAME",
+  "mode": "offline",
+  "scene": {
+    "name": "Pawn",
+    "width": 1280,
+    "height": 720,
+    "clear": "0A1F28FF",
+    "encoding": "cp1251",
+    "layers": [
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 28.0,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[0]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 39.0,
+        "y": 28.0,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[1]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 49.0,
+        "y": 28.0,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[2]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 34.0,
+        "y": 34.22222137451172,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[3]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 44.0,
+        "y": 34.22222137451172,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[4]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 40.44443893432617,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[5]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 39.0,
+        "y": 40.44443893432617,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[6]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 49.0,
+        "y": 40.44443893432617,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[7]",
+        "scope": "global"
+      },
+      {
+        "text": "BOX GEOMETRY",
+        "x": 64.5,
+        "y": 26.62640953063965,
+        "font": 2,
+        "letter": [
+          0.2904999852180481,
+          2.073199987411499
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[8]",
+        "scope": "global"
+      },
+      {
+        "text": "ALIGNMENT   /   ZERO   /   SIGN",
+        "x": 611.0,
+        "y": 26.62640953063965,
+        "font": 2,
+        "letter": [
+          0.2904999852180481,
+          2.073199987411499
+        ],
+        "size": [
+          0.0,
+          90.0
+        ],
+        "align": 3,
+        "prop": true,
+        "box": false,
+        "color": "95B4B5FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[9]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 61.599998474121094,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          582.0,
+          1.244439959526062
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[10]",
+        "scope": "global"
+      },
+      {
+        "text": "Ocean Sprint",
+        "x": 31.25,
+        "y": 90.6111068725586,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          372.375,
+          26.625
+        ],
+        "align": 0,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "102D36FF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[11]",
+        "scope": "global"
+      },
+      {
+        "text": "00",
+        "x": 423.5,
+        "y": 89.5947036743164,
+        "font": 3,
+        "letter": [
+          0.44909998774528503,
+          2.190500020980835
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[12]",
+        "scope": "global"
+      },
+      {
+        "text": "DEFAULT",
+        "x": 480.5,
+        "y": 89.23018646240234,
+        "font": 2,
+        "letter": [
+          0.33799999952316284,
+          2.1951000690460205
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[13]",
+        "scope": "global"
+      },
+      {
+        "text": "Ocean Sprint",
+        "x": 31.25,
+        "y": 126.69999694824219,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          372.375,
+          26.625
+        ],
+        "align": 1,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[14]",
+        "scope": "global"
+      },
+      {
+        "text": "01",
+        "x": 423.5,
+        "y": 125.68357849121094,
+        "font": 3,
+        "letter": [
+          0.44909998774528503,
+          2.190500020980835
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[15]",
+        "scope": "global"
+      },
+      {
+        "text": "LEFT",
+        "x": 480.5,
+        "y": 125.31907653808594,
+        "font": 2,
+        "letter": [
+          0.33799999952316284,
+          2.1951000690460205
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[16]",
+        "scope": "global"
+      },
+      {
+        "text": "Ocean Sprint",
+        "x": 201.875,
+        "y": 162.7888946533203,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          26.625,
+          341.125
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "102D36FF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[17]",
+        "scope": "global"
+      },
+      {
+        "text": "02",
+        "x": 423.5,
+        "y": 161.77247619628906,
+        "font": 3,
+        "letter": [
+          0.44909998774528503,
+          2.190500020980835
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[18]",
+        "scope": "global"
+      },
+      {
+        "text": "CENTER",
+        "x": 480.5,
+        "y": 161.40797424316406,
+        "font": 2,
+        "letter": [
+          0.33799999952316284,
+          2.1951000690460205
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[19]",
+        "scope": "global"
+      },
+      {
+        "text": "Ocean Sprint",
+        "x": 372.25,
+        "y": 198.87777709960938,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          32.125,
+          26.625
+        ],
+        "align": 3,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[20]",
+        "scope": "global"
+      },
+      {
+        "text": "03",
+        "x": 423.5,
+        "y": 197.86135864257812,
+        "font": 3,
+        "letter": [
+          0.44909998774528503,
+          2.190500020980835
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[21]",
+        "scope": "global"
+      },
+      {
+        "text": "RIGHT",
+        "x": 480.5,
+        "y": 197.49685668945312,
+        "font": 2,
+        "letter": [
+          0.33799999952316284,
+          2.1951000690460205
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[22]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 243.91111755371094,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          582.0,
+          1.244439959526062
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[23]",
+        "scope": "global"
+      },
+      {
+        "text": "LETTER X",
+        "x": 101.75,
+        "y": 262.45648193359375,
+        "font": 2,
+        "letter": [
+          0.3005000054836273,
+          1.951200008392334
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "95B4B5FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[24]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 101.75,
+        "y": 305.5626525878906,
+        "font": 1,
+        "letter": [
+          -0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          26.625,
+          106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[25]",
+        "scope": "global"
+      },
+      {
+        "text": "-0.5375",
+        "x": 101.75,
+        "y": 335.76239013671875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[26]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 101.75,
+        "y": 370.27374267578125,
+        "font": 1,
+        "letter": [
+          0.0,
+          2.21875
+        ],
+        "size": [
+          26.625,
+          106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[27]",
+        "scope": "global"
+      },
+      {
+        "text": "0",
+        "x": 101.75,
+        "y": 400.4735107421875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[28]",
+        "scope": "global"
+      },
+      {
+        "text": "LETTER Y",
+        "x": 247.25,
+        "y": 262.45648193359375,
+        "font": 2,
+        "letter": [
+          0.3005000054836273,
+          1.951200008392334
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "95B4B5FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[29]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 174.25,
+        "y": 264.4444274902344,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          1.0,
+          148.7111053466797
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[30]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 247.25,
+        "y": 327.23736572265625,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          -2.21875
+        ],
+        "size": [
+          26.625,
+          106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[31]",
+        "scope": "global"
+      },
+      {
+        "text": "-2.21875",
+        "x": 247.25,
+        "y": 335.76239013671875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[32]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 247.25,
+        "y": 381.1111145019531,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          0.0
+        ],
+        "size": [
+          26.625,
+          106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[33]",
+        "scope": "global"
+      },
+      {
+        "text": "0",
+        "x": 247.25,
+        "y": 400.4735107421875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[34]",
+        "scope": "global"
+      },
+      {
+        "text": "SIZE X",
+        "x": 392.75,
+        "y": 262.45648193359375,
+        "font": 2,
+        "letter": [
+          0.3005000054836273,
+          1.951200008392334
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "95B4B5FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[35]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 319.75,
+        "y": 264.4444274902344,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          1.0,
+          148.7111053466797
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[36]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 392.75,
+        "y": 305.5626525878906,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          -26.625,
+          106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[37]",
+        "scope": "global"
+      },
+      {
+        "text": "-26.625",
+        "x": 392.75,
+        "y": 335.76239013671875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[38]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 392.75,
+        "y": 370.27374267578125,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          0.0,
+          106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[39]",
+        "scope": "global"
+      },
+      {
+        "text": "0",
+        "x": 392.75,
+        "y": 400.4735107421875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[40]",
+        "scope": "global"
+      },
+      {
+        "text": "SIZE Y",
+        "x": 538.25,
+        "y": 262.45648193359375,
+        "font": 2,
+        "letter": [
+          0.3005000054836273,
+          1.951200008392334
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "95B4B5FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[41]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 465.25,
+        "y": 264.4444274902344,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          1.0,
+          148.7111053466797
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[42]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 538.25,
+        "y": 305.5626525878906,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          26.625,
+          -106.5
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[43]",
+        "scope": "global"
+      },
+      {
+        "text": "-106.5",
+        "x": 538.25,
+        "y": 335.76239013671875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[44]",
+        "scope": "global"
+      },
+      {
+        "text": "Sprint",
+        "x": 538.25,
+        "y": 370.27374267578125,
+        "font": 1,
+        "letter": [
+          0.5375000238418579,
+          2.21875
+        ],
+        "size": [
+          26.625,
+          0.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": true,
+        "color": "FFF1D8FF",
+        "boxColor": "21414AFF",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": true,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[45]",
+        "scope": "global"
+      },
+      {
+        "text": "0",
+        "x": 538.25,
+        "y": 400.4735107421875,
+        "font": 1,
+        "letter": [
+          0.313400000333786,
+          1.6410000324249268
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[46]",
+        "scope": "global"
+      }
+    ]
+  }
+}

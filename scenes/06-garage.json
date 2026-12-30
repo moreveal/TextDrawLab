@@ -1,0 +1,858 @@
+{
+  "name": "Гараж и модели",
+  "width": 1280,
+  "height": 720,
+  "clear": "0A1F28FF",
+  "encoding": "cp1251",
+  "layers": [
+    {
+      "name": "Флаг · 1/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/2",
+      "text": "LD_BUM:blkdot",
+      "x": 34.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/4",
+      "text": "LD_BUM:blkdot",
+      "x": 44.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Серия",
+      "text": "GARAGE PREVIEWS",
+      "x": 64.5,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Раздел",
+      "text": "FONT   /   05",
+      "x": 611.0,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "95B4B5FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · сверху",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 61.6,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · тип",
+      "text": "VEHICLE",
+      "x": 29.0,
+      "y": 84.50091,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "VEHICLE · номер",
+      "text": "411",
+      "x": 214.0,
+      "y": 83.60581,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "FF793FFF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "VEHICLE · фон",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        185.0,
+        230.22222
+      ],
+      "color": "102D36FF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 1/1 X",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 1/1 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 1/2 X",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 347.82222,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 1/2 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 336.62222,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 2/1 X",
+      "text": "LD_BUM:blkdot",
+      "x": 203.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 2/1 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 212.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 2/2 X",
+      "text": "LD_BUM:blkdot",
+      "x": 203.5,
+      "y": 347.82222,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · угол 2/2 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 212.5,
+      "y": 336.62222,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "411 · INFERNUS",
+      "text": "Preview",
+      "font": 5,
+      "x": 35.0,
+      "y": 126.93333,
+      "size": [
+        173.0,
+        215.28889
+      ],
+      "color": "FFFFFFFF",
+      "background": "00000000",
+      "model": 411,
+      "rotation": [
+        -12,
+        0,
+        -36
+      ],
+      "zoom": 1.08,
+      "vehicle": [
+        6,
+        1
+      ],
+      "shadow": 0
+    },
+    {
+      "name": "VEHICLE · название",
+      "text": "INFERNUS",
+      "x": 29.0,
+      "y": 363.81312,
+      "font": 3,
+      "letter": [
+        0.6443,
+        3.1429
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "VEHICLE · масштаб",
+      "text": "ZOOM   1.08",
+      "x": 29.0,
+      "y": 402.46379,
+      "font": 2,
+      "letter": [
+        0.2817,
+        1.8293
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "VEHICLE · поворот",
+      "text": "Z   -36",
+      "x": 214.0,
+      "y": 402.46379,
+      "font": 2,
+      "letter": [
+        0.2817,
+        1.8293
+      ],
+      "color": "FF793FFF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "SKIN · тип",
+      "text": "SKIN",
+      "x": 227.5,
+      "y": 84.50091,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "SKIN · номер",
+      "text": "7",
+      "x": 412.5,
+      "y": 83.60581,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "64E3CDFF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "SKIN · фон",
+      "text": "LD_BUM:blkdot",
+      "x": 227.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        185.0,
+        230.22222
+      ],
+      "color": "102D36FF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 1/1 X",
+      "text": "LD_BUM:blkdot",
+      "x": 227.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 1/1 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 227.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 1/2 X",
+      "text": "LD_BUM:blkdot",
+      "x": 227.5,
+      "y": 347.82222,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 1/2 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 227.5,
+      "y": 336.62222,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 2/1 X",
+      "text": "LD_BUM:blkdot",
+      "x": 402.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 2/1 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 411.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 2/2 X",
+      "text": "LD_BUM:blkdot",
+      "x": 402.0,
+      "y": 347.82222,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · угол 2/2 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 411.0,
+      "y": 336.62222,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "7 · CIVILIAN",
+      "text": "Preview",
+      "font": 5,
+      "x": 233.5,
+      "y": 126.93333,
+      "size": [
+        173.0,
+        215.28889
+      ],
+      "color": "FFFFFFFF",
+      "background": "00000000",
+      "model": 7,
+      "rotation": [
+        0,
+        0,
+        20
+      ],
+      "zoom": 1.05,
+      "vehicle": [
+        -1,
+        -1
+      ],
+      "shadow": 0
+    },
+    {
+      "name": "SKIN · название",
+      "text": "CIVILIAN",
+      "x": 227.5,
+      "y": 363.81312,
+      "font": 3,
+      "letter": [
+        0.6443,
+        3.1429
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "SKIN · масштаб",
+      "text": "ZOOM   1.05",
+      "x": 227.5,
+      "y": 402.46379,
+      "font": 2,
+      "letter": [
+        0.2817,
+        1.8293
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "SKIN · поворот",
+      "text": "Z   +20",
+      "x": 412.5,
+      "y": 402.46379,
+      "font": 2,
+      "letter": [
+        0.2817,
+        1.8293
+      ],
+      "color": "64E3CDFF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "OBJECT · тип",
+      "text": "OBJECT",
+      "x": 426.0,
+      "y": 84.50091,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "OBJECT · номер",
+      "text": "1274",
+      "x": 611.0,
+      "y": 83.60581,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "F8B970FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "OBJECT · фон",
+      "text": "LD_BUM:blkdot",
+      "x": 426.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        185.0,
+        230.22222
+      ],
+      "color": "102D36FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 1/1 X",
+      "text": "LD_BUM:blkdot",
+      "x": 426.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 1/1 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 426.0,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 1/2 X",
+      "text": "LD_BUM:blkdot",
+      "x": 426.0,
+      "y": 347.82222,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 1/2 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 426.0,
+      "y": 336.62222,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 2/1 X",
+      "text": "LD_BUM:blkdot",
+      "x": 600.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 2/1 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 609.5,
+      "y": 119.46667,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 2/2 X",
+      "text": "LD_BUM:blkdot",
+      "x": 600.5,
+      "y": 347.82222,
+      "font": 4,
+      "size": [
+        10.5,
+        1.86667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · угол 2/2 Y",
+      "text": "LD_BUM:blkdot",
+      "x": 609.5,
+      "y": 336.62222,
+      "font": 4,
+      "size": [
+        1.5,
+        13.06667
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "1274 · DOLLAR",
+      "text": "Preview",
+      "font": 5,
+      "x": 432.0,
+      "y": 126.93333,
+      "size": [
+        173.0,
+        215.28889
+      ],
+      "color": "FFFFFFFF",
+      "background": "00000000",
+      "model": 1274,
+      "rotation": [
+        -9,
+        0,
+        -23
+      ],
+      "zoom": 1.1,
+      "vehicle": [
+        -1,
+        -1
+      ],
+      "shadow": 0
+    },
+    {
+      "name": "OBJECT · название",
+      "text": "DOLLAR",
+      "x": 426.0,
+      "y": 363.81312,
+      "font": 3,
+      "letter": [
+        0.6443,
+        3.1429
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "OBJECT · масштаб",
+      "text": "ZOOM   1.10",
+      "x": 426.0,
+      "y": 402.46379,
+      "font": 2,
+      "letter": [
+        0.2817,
+        1.8293
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "OBJECT · поворот",
+      "text": "Z   -23",
+      "x": 611.0,
+      "y": 402.46379,
+      "font": 2,
+      "letter": [
+        0.2817,
+        1.8293
+      ],
+      "color": "F8B970FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    }
+  ]
+}

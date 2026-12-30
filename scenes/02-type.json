@@ -1,0 +1,626 @@
+{
+  "name": "Шрифты и интервалы",
+  "width": 1280,
+  "height": 720,
+  "clear": "0A1F28FF",
+  "encoding": "cp1251",
+  "layers": [
+    {
+      "name": "Флаг · 1/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/2",
+      "text": "LD_BUM:blkdot",
+      "x": 34.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/4",
+      "text": "LD_BUM:blkdot",
+      "x": 44.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Серия",
+      "text": "TYPE SPECIMEN",
+      "x": 64.5,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Раздел",
+      "text": "FONT   /   00 - 03",
+      "x": 611.0,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "95B4B5FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · сверху",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 61.6,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Стиль",
+      "text": "FONT",
+      "x": 29.5,
+      "y": 85.12314,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Пропорциональный",
+      "text": "PROPORTIONAL",
+      "x": 123.0,
+      "y": 85.12314,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "64E3CDFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Фиксированный",
+      "text": "FIXED WIDTH",
+      "x": 376.5,
+      "y": 85.12314,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "64E3CDFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Колонки",
+      "text": "LD_BUM:blkdot",
+      "x": 345.0,
+      "y": 82.13333,
+      "font": 4,
+      "size": [
+        1.0,
+        295.55556
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Линия 0",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 115.11111,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Номер 0",
+      "text": "00",
+      "x": 30.0,
+      "y": 130.29319,
+      "font": 3,
+      "letter": [
+        0.7029,
+        3.4286
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Название 0",
+      "text": "GOTHIC",
+      "x": 70.0,
+      "y": 140.45309,
+      "font": 1,
+      "letter": [
+        0.2743,
+        1.4359
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Font 0 · пропорциональный",
+      "text": "Willow 94",
+      "x": 122.0,
+      "y": 130.58267,
+      "font": 0,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": true
+    },
+    {
+      "name": "Font 0 · фиксированный",
+      "text": "Willow 94",
+      "x": 375.0,
+      "y": 130.58267,
+      "font": 0,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": false
+    },
+    {
+      "name": "Линия 1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 180.44444,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Номер 1",
+      "text": "01",
+      "x": 30.0,
+      "y": 195.62652,
+      "font": 3,
+      "letter": [
+        0.7029,
+        3.4286
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Название 1",
+      "text": "SANS",
+      "x": 70.0,
+      "y": 205.78643,
+      "font": 1,
+      "letter": [
+        0.2743,
+        1.4359
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Font 1 · пропорциональный",
+      "text": "Willow 94",
+      "x": 122.0,
+      "y": 195.916,
+      "font": 1,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": true
+    },
+    {
+      "name": "Font 1 · фиксированный",
+      "text": "Willow 94",
+      "x": 375.0,
+      "y": 195.916,
+      "font": 1,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": false
+    },
+    {
+      "name": "Линия 2",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 245.77778,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Номер 2",
+      "text": "02",
+      "x": 30.0,
+      "y": 260.95986,
+      "font": 3,
+      "letter": [
+        0.7029,
+        3.4286
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Название 2",
+      "text": "WIDE",
+      "x": 70.0,
+      "y": 271.11976,
+      "font": 1,
+      "letter": [
+        0.2743,
+        1.4359
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Font 2 · пропорциональный",
+      "text": "Willow 94",
+      "x": 122.0,
+      "y": 261.24933,
+      "font": 2,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": true
+    },
+    {
+      "name": "Font 2 · фиксированный",
+      "text": "Willow 94",
+      "x": 375.0,
+      "y": 261.24933,
+      "font": 2,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": false
+    },
+    {
+      "name": "Линия 3",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 311.11111,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Номер 3",
+      "text": "03",
+      "x": 30.0,
+      "y": 326.29319,
+      "font": 3,
+      "letter": [
+        0.7029,
+        3.4286
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Название 3",
+      "text": "BLOCK",
+      "x": 70.0,
+      "y": 336.45309,
+      "font": 1,
+      "letter": [
+        0.2743,
+        1.4359
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Font 3 · пропорциональный",
+      "text": "Willow 94",
+      "x": 122.0,
+      "y": 326.58267,
+      "font": 3,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": true
+    },
+    {
+      "name": "Font 3 · фиксированный",
+      "text": "Willow 94",
+      "x": 375.0,
+      "y": 326.58267,
+      "font": 3,
+      "letter": [
+        0.72,
+        3.35
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ],
+      "prop": false
+    },
+    {
+      "name": "Линия · снизу",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 387.64444,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Ширина",
+      "text": "LETTER SIZE",
+      "x": 29.0,
+      "y": 402.45647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Значения",
+      "text": "0.72   X   3.35",
+      "x": 611.0,
+      "y": 401.19686,
+      "font": 2,
+      "letter": [
+        0.338,
+        2.1951
+      ],
+      "color": "FFF1D8FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    }
+  ]
+}

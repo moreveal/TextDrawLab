@@ -1,0 +1,696 @@
+{
+  "name": "Цвета и клавиши",
+  "width": 1280,
+  "height": 720,
+  "clear": "0A1F28FF",
+  "encoding": "cp1251",
+  "layers": [
+    {
+      "name": "Флаг · 1/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/2",
+      "text": "LD_BUM:blkdot",
+      "x": 34.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/4",
+      "text": "LD_BUM:blkdot",
+      "x": 44.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Серия",
+      "text": "CONTROL CODES",
+      "x": 64.5,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Раздел",
+      "text": "COLOUR   /   INPUT   /   BREAKS",
+      "x": 611.0,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "95B4B5FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · сверху",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 61.6,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Легенда · цвет",
+      "text": "COLOUR",
+      "x": 29.0,
+      "y": 85.12314,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Светлая полоса для тёмных цветов",
+      "text": "LD_BUM:blkdot",
+      "x": 135.5,
+      "y": 79.64444,
+      "font": 4,
+      "size": [
+        244.5,
+        32.35556
+      ],
+      "color": "FFF1D8FF",
+      "shadow": 0
+    },
+    {
+      "name": "Цветовые коды",
+      "text": "~r~RED   ~g~GREEN   ~b~BLUE",
+      "x": 149.5,
+      "y": 84.0,
+      "font": 1,
+      "letter": [
+        0.514,
+        2.39
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Светлые цвета",
+      "text": "~y~GOLD   ~p~PURPLE   ~w~WHITE",
+      "x": 397.5,
+      "y": 84.0,
+      "font": 1,
+      "letter": [
+        0.455,
+        2.39
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · цвет",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 128.17778,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Легенда · кнопки",
+      "text": "DIRECTION",
+      "x": 29.0,
+      "y": 156.05647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подложка · LEFT",
+      "text": "LD_BUM:blkdot",
+      "x": 136.0,
+      "y": 145.6,
+      "font": 4,
+      "size": [
+        32.0,
+        39.82222
+      ],
+      "color": "FFF1D8FF",
+      "shadow": 0
+    },
+    {
+      "name": "Стрелка · ~<~",
+      "text": "~<~",
+      "x": 139.0,
+      "y": 146.84444,
+      "font": 1,
+      "letter": [
+        0.71,
+        3.57
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подпись · LEFT",
+      "text": "LEFT",
+      "x": 179.0,
+      "y": 155.42641,
+      "font": 2,
+      "letter": [
+        0.3193,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подложка · UP",
+      "text": "LD_BUM:blkdot",
+      "x": 259.5,
+      "y": 145.6,
+      "font": 4,
+      "size": [
+        32.0,
+        39.82222
+      ],
+      "color": "FFF1D8FF",
+      "shadow": 0
+    },
+    {
+      "name": "Стрелка · ~u~",
+      "text": "~u~",
+      "x": 262.5,
+      "y": 146.84444,
+      "font": 1,
+      "letter": [
+        0.71,
+        3.57
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подпись · UP",
+      "text": "UP",
+      "x": 302.5,
+      "y": 155.42641,
+      "font": 2,
+      "letter": [
+        0.3193,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подложка · DOWN",
+      "text": "LD_BUM:blkdot",
+      "x": 383.0,
+      "y": 145.6,
+      "font": 4,
+      "size": [
+        32.0,
+        39.82222
+      ],
+      "color": "FFF1D8FF",
+      "shadow": 0
+    },
+    {
+      "name": "Стрелка · ~d~",
+      "text": "~d~",
+      "x": 386.0,
+      "y": 146.84444,
+      "font": 1,
+      "letter": [
+        0.71,
+        3.57
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подпись · DOWN",
+      "text": "DOWN",
+      "x": 426.0,
+      "y": 155.42641,
+      "font": 2,
+      "letter": [
+        0.3193,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подложка · RIGHT",
+      "text": "LD_BUM:blkdot",
+      "x": 506.5,
+      "y": 145.6,
+      "font": 4,
+      "size": [
+        32.0,
+        39.82222
+      ],
+      "color": "FFF1D8FF",
+      "shadow": 0
+    },
+    {
+      "name": "Стрелка · ~>~",
+      "text": "~>~",
+      "x": 509.5,
+      "y": 146.84444,
+      "font": 1,
+      "letter": [
+        0.71,
+        3.57
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Подпись · RIGHT",
+      "text": "RIGHT",
+      "x": 549.5,
+      "y": 155.42641,
+      "font": 2,
+      "letter": [
+        0.3193,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · направление",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 201.6,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Легенда · клавиши",
+      "text": "KEY BIND",
+      "x": 29.0,
+      "y": 228.85647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Клавиша · SPRINT",
+      "text": "LD_BUM:blkdot",
+      "x": 136.0,
+      "y": 223.37778,
+      "font": 4,
+      "size": [
+        63.0,
+        30.48889
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Код · PED_SPRINT",
+      "text": "~k~~PED_SPRINT~",
+      "x": 167.5,
+      "y": 230.84444,
+      "font": 1,
+      "letter": [
+        0.3385,
+        1.746
+      ],
+      "color": "0A1F28FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Действие · SPRINT",
+      "text": "SPRINT",
+      "x": 207.5,
+      "y": 230.41682,
+      "font": 1,
+      "letter": [
+        0.333,
+        1.7436
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Клавиша · JUMP",
+      "text": "LD_BUM:blkdot",
+      "x": 298.0,
+      "y": 223.37778,
+      "font": 4,
+      "size": [
+        63.0,
+        30.48889
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Код · PED_JUMPING",
+      "text": "~k~~PED_JUMPING~",
+      "x": 329.5,
+      "y": 230.84444,
+      "font": 1,
+      "letter": [
+        0.3385,
+        1.746
+      ],
+      "color": "0A1F28FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Действие · JUMP",
+      "text": "JUMP",
+      "x": 369.5,
+      "y": 230.41682,
+      "font": 1,
+      "letter": [
+        0.333,
+        1.7436
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Клавиша · ENTER CAR",
+      "text": "LD_BUM:blkdot",
+      "x": 460.0,
+      "y": 223.37778,
+      "font": 4,
+      "size": [
+        63.0,
+        30.48889
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Код · VEHICLE_ENTER_EXIT",
+      "text": "~k~~VEHICLE_ENTER_EXIT~",
+      "x": 491.5,
+      "y": 230.84444,
+      "font": 1,
+      "letter": [
+        0.3385,
+        1.746
+      ],
+      "color": "0A1F28FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Действие · ENTER CAR",
+      "text": "ENTER CAR",
+      "x": 531.5,
+      "y": 230.41682,
+      "font": 1,
+      "letter": [
+        0.333,
+        1.7436
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · клавиши",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 276.88889,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Легенда · строки",
+      "text": "NEW LINE",
+      "x": 29.0,
+      "y": 307.87869,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Маркер задания",
+      "text": "LD_BUM:blkdot",
+      "x": 136.0,
+      "y": 306.75556,
+      "font": 4,
+      "size": [
+        2.5,
+        98.31111
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Перенос и подсветка",
+      "text": "~y~Reach the checkpoint~n~~w~Hold ~h~~k~~PED_SPRINT~ ~w~to sprint.~n~~w~Follow the ~p~purple ~w~route.",
+      "x": 152.5,
+      "y": 299.28889,
+      "font": 1,
+      "letter": [
+        0.655,
+        3.65
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    }
+  ]
+}

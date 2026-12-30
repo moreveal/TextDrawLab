@@ -1,0 +1,554 @@
+{
+  "name": "Отражения",
+  "width": 1280,
+  "height": 720,
+  "clear": "0A1F28FF",
+  "encoding": "cp1251",
+  "layers": [
+    {
+      "name": "Флаг · 1/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/2",
+      "text": "LD_BUM:blkdot",
+      "x": 34.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/4",
+      "text": "LD_BUM:blkdot",
+      "x": 44.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Серия",
+      "text": "MIRROR TEST",
+      "x": 64.5,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Раздел",
+      "text": "LETTER SIZE   /   TEXT SIZE",
+      "x": 611.0,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "95B4B5FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · сверху",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 61.6,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Режим · Normal",
+      "text": "Normal",
+      "x": 101.75,
+      "y": 88.18876,
+      "font": 2,
+      "letter": [
+        0.4132,
+        2.6829
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Normal · Font 0",
+      "text": "Rally",
+      "x": 101.75,
+      "y": 147.30489,
+      "font": 0,
+      "letter": [
+        0.95,
+        4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Normal · Font 3",
+      "text": "NITRO",
+      "x": 101.75,
+      "y": 216.99378,
+      "font": 3,
+      "letter": [
+        0.95,
+        4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Normal · стрелка",
+      "text": "LD_BEAT:upr",
+      "x": 73.75,
+      "y": 282.48889,
+      "font": 4,
+      "size": [
+        56.0,
+        69.68889
+      ],
+      "color": "FFF1D8FF",
+      "shadow": 0
+    },
+    {
+      "name": "Normal · размер",
+      "text": "+0.95  /  +4.60",
+      "x": 101.75,
+      "y": 395.58902,
+      "font": 2,
+      "letter": [
+        0.3104,
+        2.3171
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        32,
+        137
+      ]
+    },
+    {
+      "name": "Разделитель 1",
+      "text": "LD_BUM:blkdot",
+      "x": 174.25,
+      "y": 86.48889,
+      "font": 4,
+      "size": [
+        1.0,
+        276.88889
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Режим · Flip X",
+      "text": "Flip X",
+      "x": 247.25,
+      "y": 88.18876,
+      "font": 2,
+      "letter": [
+        0.4132,
+        2.6829
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Flip X · Font 0",
+      "text": "Rally",
+      "x": 247.25,
+      "y": 147.30489,
+      "font": 0,
+      "letter": [
+        -0.95,
+        4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Flip X · Font 3",
+      "text": "NITRO",
+      "x": 247.25,
+      "y": 216.99378,
+      "font": 3,
+      "letter": [
+        -0.95,
+        4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Flip X · стрелка",
+      "text": "LD_BEAT:upr",
+      "x": 275.25,
+      "y": 282.48889,
+      "font": 4,
+      "size": [
+        -56.0,
+        69.68889
+      ],
+      "color": "FF793FFF",
+      "shadow": 0
+    },
+    {
+      "name": "Flip X · размер",
+      "text": "-0.95  /  +4.60",
+      "x": 247.25,
+      "y": 395.58902,
+      "font": 2,
+      "letter": [
+        0.3104,
+        2.3171
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        32,
+        137
+      ]
+    },
+    {
+      "name": "Разделитель 2",
+      "text": "LD_BUM:blkdot",
+      "x": 319.75,
+      "y": 86.48889,
+      "font": 4,
+      "size": [
+        1.0,
+        276.88889
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Режим · Flip Y",
+      "text": "Flip Y",
+      "x": 392.75,
+      "y": 88.18876,
+      "font": 2,
+      "letter": [
+        0.4132,
+        2.6829
+      ],
+      "color": "64E3CDFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Flip Y · Font 0",
+      "text": "Rally",
+      "x": 392.75,
+      "y": 193.67289,
+      "font": 0,
+      "letter": [
+        0.95,
+        -4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Flip Y · Font 3",
+      "text": "NITRO",
+      "x": 392.75,
+      "y": 263.36178,
+      "font": 3,
+      "letter": [
+        0.95,
+        -4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Flip Y · стрелка",
+      "text": "LD_BEAT:upr",
+      "x": 364.75,
+      "y": 352.17778,
+      "font": 4,
+      "size": [
+        56.0,
+        -69.68889
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Flip Y · размер",
+      "text": "+0.95  /  -4.60",
+      "x": 392.75,
+      "y": 395.58902,
+      "font": 2,
+      "letter": [
+        0.3104,
+        2.3171
+      ],
+      "color": "64E3CDFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        32,
+        137
+      ]
+    },
+    {
+      "name": "Разделитель 3",
+      "text": "LD_BUM:blkdot",
+      "x": 465.25,
+      "y": 86.48889,
+      "font": 4,
+      "size": [
+        1.0,
+        276.88889
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Режим · Flip XY",
+      "text": "Flip XY",
+      "x": 538.25,
+      "y": 88.18876,
+      "font": 2,
+      "letter": [
+        0.4132,
+        2.6829
+      ],
+      "color": "F8B970FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Flip XY · Font 0",
+      "text": "Rally",
+      "x": 538.25,
+      "y": 193.67289,
+      "font": 0,
+      "letter": [
+        -0.95,
+        -4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Flip XY · Font 3",
+      "text": "NITRO",
+      "x": 538.25,
+      "y": 263.36178,
+      "font": 3,
+      "letter": [
+        -0.95,
+        -4.6
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        28,
+        136
+      ]
+    },
+    {
+      "name": "Flip XY · стрелка",
+      "text": "LD_BEAT:upr",
+      "x": 566.25,
+      "y": 352.17778,
+      "font": 4,
+      "size": [
+        -56.0,
+        -69.68889
+      ],
+      "color": "F8B970FF",
+      "shadow": 0
+    },
+    {
+      "name": "Flip XY · размер",
+      "text": "-0.95  /  -4.60",
+      "x": 538.25,
+      "y": 395.58902,
+      "font": 2,
+      "letter": [
+        0.3104,
+        2.3171
+      ],
+      "color": "F8B970FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        32,
+        137
+      ]
+    },
+    {
+      "name": "Разделитель · снизу",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 380.17778,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    }
+  ]
+}

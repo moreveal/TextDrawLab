@@ -1,0 +1,2543 @@
+{
+  "layers": [
+    {
+      "id": 0,
+      "pos": [
+        58.0,
+        45.0
+      ],
+      "rect": [
+        58.0,
+        45.0,
+        68.0,
+        55.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        45,
+        68,
+        54
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[0]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        28.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 1,
+      "pos": [
+        78.0,
+        45.0
+      ],
+      "rect": [
+        78.0,
+        45.0,
+        88.0,
+        55.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        78,
+        45,
+        88,
+        54
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[1]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        39.0,
+        28.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 2,
+      "pos": [
+        98.0,
+        45.0
+      ],
+      "rect": [
+        98.0,
+        45.0,
+        108.0,
+        55.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        98,
+        45,
+        108,
+        54
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[2]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        49.0,
+        28.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 3,
+      "pos": [
+        68.0,
+        55.0
+      ],
+      "rect": [
+        68.0,
+        55.0,
+        78.0,
+        65.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        68,
+        55,
+        78,
+        65
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[3]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        34.0,
+        34.22222137451172
+      ],
+      "selectable": false
+    },
+    {
+      "id": 4,
+      "pos": [
+        88.0,
+        55.0
+      ],
+      "rect": [
+        88.0,
+        55.0,
+        98.0,
+        65.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        88,
+        55,
+        98,
+        65
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[4]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        44.0,
+        34.22222137451172
+      ],
+      "selectable": false
+    },
+    {
+      "id": 5,
+      "pos": [
+        58.0,
+        64.99999237060547
+      ],
+      "rect": [
+        58.0,
+        64.99999237060547,
+        68.0,
+        74.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        64,
+        68,
+        74
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[5]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        40.44443893432617
+      ],
+      "selectable": false
+    },
+    {
+      "id": 6,
+      "pos": [
+        78.0,
+        64.99999237060547
+      ],
+      "rect": [
+        78.0,
+        64.99999237060547,
+        88.0,
+        74.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        78,
+        64,
+        88,
+        74
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[6]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        39.0,
+        40.44443893432617
+      ],
+      "selectable": false
+    },
+    {
+      "id": 7,
+      "pos": [
+        98.0,
+        64.99999237060547
+      ],
+      "rect": [
+        98.0,
+        64.99999237060547,
+        108.0,
+        74.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        98,
+        64,
+        108,
+        74
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[7]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        49.0,
+        40.44443893432617
+      ],
+      "selectable": false
+    },
+    {
+      "id": 8,
+      "pos": [
+        129.0,
+        42.79241943359375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          129.0,
+          42.79241943359375,
+          11
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        129,
+        42,
+        1280,
+        222
+      ],
+      "text": "MIRROR TEST",
+      "bytes": 11,
+      "resolved": "MIRROR TEST",
+      "name": "TDL_Text[8]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        64.5,
+        26.62640953063965
+      ],
+      "selectable": false
+    },
+    {
+      "id": 9,
+      "pos": [
+        1222.0,
+        42.79241943359375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          901.8690185546875,
+          42.79241943359375,
+          27
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        2444,
+        42,
+        1222,
+        222
+      ],
+      "text": "LETTER SIZE   /   TEXT SIZE",
+      "bytes": 27,
+      "resolved": "LETTER SIZE   /   TEXT SIZE",
+      "name": "TDL_Text[9]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        611.0,
+        26.62640953063965
+      ],
+      "selectable": false
+    },
+    {
+      "id": 10,
+      "pos": [
+        58.0,
+        99.0
+      ],
+      "rect": [
+        58.0,
+        99.0,
+        1222.0,
+        100.99999237060547
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        99,
+        1222,
+        100
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[10]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        61.599998474121094
+      ],
+      "selectable": false
+    },
+    {
+      "id": 11,
+      "pos": [
+        203.5,
+        141.73187255859375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          135.73519897460938,
+          141.73187255859375,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        113,
+        141,
+        293,
+        1421
+      ],
+      "text": "Normal",
+      "bytes": 6,
+      "resolved": "Normal",
+      "name": "TDL_Text[11]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        101.75,
+        88.18875885009766
+      ],
+      "selectable": false
+    },
+    {
+      "id": 12,
+      "pos": [
+        203.5,
+        236.73995971679688
+      ],
+      "rect": null,
+      "lines": [
+        [
+          148.39999389648438,
+          236.73995971679688,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        67,
+        236,
+        339,
+        292
+      ],
+      "text": "Rally",
+      "bytes": 5,
+      "resolved": "Rally",
+      "name": "TDL_Text[12]",
+      "scope": "global",
+      "font": 0,
+      "inputXY": [
+        101.75,
+        147.3048858642578
+      ],
+      "selectable": false
+    },
+    {
+      "id": 13,
+      "pos": [
+        203.5,
+        348.739990234375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          120.85000610351562,
+          348.739990234375,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        67,
+        348,
+        339,
+        404
+      ],
+      "text": "NITRO",
+      "bytes": 5,
+      "resolved": "NITRO",
+      "name": "TDL_Text[13]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        101.75,
+        216.9937744140625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 14,
+      "pos": [
+        147.5,
+        454.0000305175781
+      ],
+      "rect": [
+        147.5,
+        454.0000305175781,
+        259.5,
+        566.0000610351562
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        147,
+        454,
+        259,
+        566
+      ],
+      "text": "LD_BEAT:upr",
+      "bytes": 11,
+      "resolved": "",
+      "name": "TDL_Text[14]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        73.75,
+        282.4888916015625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 15,
+      "pos": [
+        203.5,
+        635.76806640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          108.8280029296875,
+          635.76806640625,
+          15
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        66,
+        635,
+        340,
+        699
+      ],
+      "text": "+0.95  /  +4.60",
+      "bytes": 15,
+      "resolved": "+0.95  /  +4.60",
+      "name": "TDL_Text[15]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        101.75,
+        395.5890197753906
+      ],
+      "selectable": false
+    },
+    {
+      "id": 16,
+      "pos": [
+        348.5,
+        139.00001525878906
+      ],
+      "rect": [
+        348.5,
+        139.00001525878906,
+        350.5,
+        584.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        348,
+        139,
+        350,
+        584
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[16]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        174.25,
+        86.4888916015625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 17,
+      "pos": [
+        494.5,
+        141.73187255859375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          442.4367980957031,
+          141.73187255859375,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        404,
+        141,
+        584,
+        1421
+      ],
+      "text": "Flip X",
+      "bytes": 6,
+      "resolved": "Flip X",
+      "name": "TDL_Text[17]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        247.25,
+        88.18875885009766
+      ],
+      "selectable": false
+    },
+    {
+      "id": 18,
+      "pos": [
+        494.5,
+        236.73995971679688
+      ],
+      "rect": null,
+      "lines": [
+        [
+          549.5999755859375,
+          236.73995971679688,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        358,
+        236,
+        630,
+        292
+      ],
+      "text": "Rally",
+      "bytes": 5,
+      "resolved": "Rally",
+      "name": "TDL_Text[18]",
+      "scope": "global",
+      "font": 0,
+      "inputXY": [
+        247.25,
+        147.3048858642578
+      ],
+      "selectable": false
+    },
+    {
+      "id": 19,
+      "pos": [
+        494.5,
+        348.739990234375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          577.1500244140625,
+          348.739990234375,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        358,
+        348,
+        630,
+        404
+      ],
+      "text": "NITRO",
+      "bytes": 5,
+      "resolved": "NITRO",
+      "name": "TDL_Text[19]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        247.25,
+        216.9937744140625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 20,
+      "pos": [
+        550.5,
+        454.0000305175781
+      ],
+      "rect": [
+        550.5,
+        454.0000305175781,
+        438.5,
+        566.0000610351562
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        550,
+        454,
+        438,
+        566
+      ],
+      "text": "LD_BEAT:upr",
+      "bytes": 11,
+      "resolved": "",
+      "name": "TDL_Text[20]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        275.25,
+        282.4888916015625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 21,
+      "pos": [
+        494.5,
+        635.76806640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          404.7944030761719,
+          635.76806640625,
+          15
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        357,
+        635,
+        631,
+        699
+      ],
+      "text": "-0.95  /  +4.60",
+      "bytes": 15,
+      "resolved": "-0.95  /  +4.60",
+      "name": "TDL_Text[21]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        247.25,
+        395.5890197753906
+      ],
+      "selectable": false
+    },
+    {
+      "id": 22,
+      "pos": [
+        639.5,
+        139.00001525878906
+      ],
+      "rect": [
+        639.5,
+        139.00001525878906,
+        641.5,
+        584.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        639,
+        139,
+        641,
+        584
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[22]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        319.75,
+        86.4888916015625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 23,
+      "pos": [
+        785.5,
+        141.73187255859375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          733.8499755859375,
+          141.73187255859375,
+          6
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        695,
+        141,
+        875,
+        1421
+      ],
+      "text": "Flip Y",
+      "bytes": 6,
+      "resolved": "Flip Y",
+      "name": "TDL_Text[23]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        392.75,
+        88.18875885009766
+      ],
+      "selectable": false
+    },
+    {
+      "id": 24,
+      "pos": [
+        785.5,
+        311.260009765625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          730.4000244140625,
+          311.260009765625,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        649,
+        311,
+        921,
+        367
+      ],
+      "text": "Rally",
+      "bytes": 5,
+      "resolved": "Rally",
+      "name": "TDL_Text[24]",
+      "scope": "global",
+      "font": 0,
+      "inputXY": [
+        392.75,
+        193.6728973388672
+      ],
+      "selectable": false
+    },
+    {
+      "id": 25,
+      "pos": [
+        785.5,
+        423.260009765625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          702.8499755859375,
+          423.260009765625,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        649,
+        423,
+        921,
+        479
+      ],
+      "text": "NITRO",
+      "bytes": 5,
+      "resolved": "NITRO",
+      "name": "TDL_Text[25]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        392.75,
+        263.3617858886719
+      ],
+      "selectable": false
+    },
+    {
+      "id": 26,
+      "pos": [
+        729.5,
+        566.0
+      ],
+      "rect": [
+        729.5,
+        566.0,
+        841.5,
+        454.0000305175781
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        729,
+        566,
+        841,
+        454
+      ],
+      "text": "LD_BEAT:upr",
+      "bytes": 11,
+      "resolved": "",
+      "name": "TDL_Text[26]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        364.75,
+        352.1777648925781
+      ],
+      "selectable": false
+    },
+    {
+      "id": 27,
+      "pos": [
+        785.5,
+        635.76806640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          695.79443359375,
+          635.76806640625,
+          15
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        648,
+        635,
+        922,
+        699
+      ],
+      "text": "+0.95  /  -4.60",
+      "bytes": 15,
+      "resolved": "+0.95  /  -4.60",
+      "name": "TDL_Text[27]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        392.75,
+        395.5890197753906
+      ],
+      "selectable": false
+    },
+    {
+      "id": 28,
+      "pos": [
+        930.5,
+        139.00001525878906
+      ],
+      "rect": [
+        930.5,
+        139.00001525878906,
+        932.5,
+        584.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        930,
+        139,
+        932,
+        584
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[28]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        465.25,
+        86.4888916015625
+      ],
+      "selectable": false
+    },
+    {
+      "id": 29,
+      "pos": [
+        1076.5,
+        141.73187255859375
+      ],
+      "rect": null,
+      "lines": [
+        [
+          1013.693603515625,
+          141.73187255859375,
+          7
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        986,
+        141,
+        1166,
+        1421
+      ],
+      "text": "Flip XY",
+      "bytes": 7,
+      "resolved": "Flip XY",
+      "name": "TDL_Text[29]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        538.25,
+        88.18875885009766
+      ],
+      "selectable": false
+    },
+    {
+      "id": 30,
+      "pos": [
+        1076.5,
+        311.260009765625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          1131.5999755859375,
+          311.260009765625,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        940,
+        311,
+        1212,
+        367
+      ],
+      "text": "Rally",
+      "bytes": 5,
+      "resolved": "Rally",
+      "name": "TDL_Text[30]",
+      "scope": "global",
+      "font": 0,
+      "inputXY": [
+        538.25,
+        193.6728973388672
+      ],
+      "selectable": false
+    },
+    {
+      "id": 31,
+      "pos": [
+        1076.5,
+        423.260009765625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          1159.1500244140625,
+          423.260009765625,
+          5
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        940,
+        423,
+        1212,
+        479
+      ],
+      "text": "NITRO",
+      "bytes": 5,
+      "resolved": "NITRO",
+      "name": "TDL_Text[31]",
+      "scope": "global",
+      "font": 3,
+      "inputXY": [
+        538.25,
+        263.3617858886719
+      ],
+      "selectable": false
+    },
+    {
+      "id": 32,
+      "pos": [
+        1132.5,
+        566.0
+      ],
+      "rect": [
+        1132.5,
+        566.0,
+        1020.5,
+        454.0000305175781
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        1132,
+        566,
+        1020,
+        454
+      ],
+      "text": "LD_BEAT:upr",
+      "bytes": 11,
+      "resolved": "",
+      "name": "TDL_Text[32]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        566.25,
+        352.1777648925781
+      ],
+      "selectable": false
+    },
+    {
+      "id": 33,
+      "pos": [
+        1076.5,
+        635.76806640625
+      ],
+      "rect": null,
+      "lines": [
+        [
+          991.7608032226562,
+          635.76806640625,
+          15
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        939,
+        635,
+        1213,
+        699
+      ],
+      "text": "-0.95  /  -4.60",
+      "bytes": 15,
+      "resolved": "-0.95  /  -4.60",
+      "name": "TDL_Text[33]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        538.25,
+        395.5890197753906
+      ],
+      "selectable": false
+    },
+    {
+      "id": 34,
+      "pos": [
+        58.0,
+        611.0
+      ],
+      "rect": [
+        58.0,
+        611.0,
+        1222.0,
+        613.0
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        58,
+        611,
+        1222,
+        613
+      ],
+      "text": "LD_BUM:blkdot",
+      "bytes": 13,
+      "resolved": "",
+      "name": "TDL_Text[34]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        29.0,
+        380.1777648925781
+      ],
+      "selectable": false
+    }
+  ],
+  "near": 0.29999998211860657,
+  "missing": [],
+  "ms": 16.63,
+  "adapter": "NVIDIA GeForce RTX 5070",
+  "batches": 26,
+  "quads": 152,
+  "previewWarnings": [],
+  "totalMs": 24.87,
+  "warnings": [],
+  "ok": true,
+  "png": "reports/mirror.png",
+  "report": "reports/mirror.report.json",
+  "width": 1280,
+  "height": 720,
+  "channels": "RGB",
+  "counts": {
+    "total": 35,
+    "visible": 35,
+    "globalTD": 35,
+    "playerTD": 0,
+    "textures": 17
+  },
+  "pixelSHA256": "58cd19fd0bce25133348530decf1a5a4cec28267948b4cc80a64b03171a8c6ba",
+  "id": "mirror",
+  "elapsedMs": 66.1,
+  "game": "$TDLAB_GAME",
+  "mode": "offline",
+  "scene": {
+    "name": "Pawn",
+    "width": 1280,
+    "height": 720,
+    "clear": "0A1F28FF",
+    "encoding": "cp1251",
+    "layers": [
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 28.0,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[0]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 39.0,
+        "y": 28.0,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[1]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 49.0,
+        "y": 28.0,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[2]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 34.0,
+        "y": 34.22222137451172,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[3]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 44.0,
+        "y": 34.22222137451172,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[4]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 40.44443893432617,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[5]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 39.0,
+        "y": 40.44443893432617,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[6]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 49.0,
+        "y": 40.44443893432617,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          5.0,
+          6.222219944000244
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[7]",
+        "scope": "global"
+      },
+      {
+        "text": "MIRROR TEST",
+        "x": 64.5,
+        "y": 26.62640953063965,
+        "font": 2,
+        "letter": [
+          0.2904999852180481,
+          2.073199987411499
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[8]",
+        "scope": "global"
+      },
+      {
+        "text": "LETTER SIZE   /   TEXT SIZE",
+        "x": 611.0,
+        "y": 26.62640953063965,
+        "font": 2,
+        "letter": [
+          0.2904999852180481,
+          2.073199987411499
+        ],
+        "size": [
+          0.0,
+          90.0
+        ],
+        "align": 3,
+        "prop": true,
+        "box": false,
+        "color": "95B4B5FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[9]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 61.599998474121094,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          582.0,
+          1.244439959526062
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[10]",
+        "scope": "global"
+      },
+      {
+        "text": "Normal",
+        "x": 101.75,
+        "y": 88.18875885009766,
+        "font": 2,
+        "letter": [
+          0.4131999909877777,
+          2.6828999519348145
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[11]",
+        "scope": "global"
+      },
+      {
+        "text": "Rally",
+        "x": 101.75,
+        "y": 147.3048858642578,
+        "font": 0,
+        "letter": [
+          0.949999988079071,
+          4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[12]",
+        "scope": "global"
+      },
+      {
+        "text": "NITRO",
+        "x": 101.75,
+        "y": 216.9937744140625,
+        "font": 3,
+        "letter": [
+          0.949999988079071,
+          4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[13]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BEAT:upr",
+        "x": 73.75,
+        "y": 282.4888916015625,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          56.0,
+          69.68888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[14]",
+        "scope": "global"
+      },
+      {
+        "text": "+0.95  /  +4.60",
+        "x": 101.75,
+        "y": 395.5890197753906,
+        "font": 2,
+        "letter": [
+          0.31040000915527344,
+          2.3171000480651855
+        ],
+        "size": [
+          32.0,
+          137.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[15]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 174.25,
+        "y": 86.4888916015625,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          1.0,
+          276.8888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[16]",
+        "scope": "global"
+      },
+      {
+        "text": "Flip X",
+        "x": 247.25,
+        "y": 88.18875885009766,
+        "font": 2,
+        "letter": [
+          0.4131999909877777,
+          2.6828999519348145
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[17]",
+        "scope": "global"
+      },
+      {
+        "text": "Rally",
+        "x": 247.25,
+        "y": 147.3048858642578,
+        "font": 0,
+        "letter": [
+          -0.949999988079071,
+          4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[18]",
+        "scope": "global"
+      },
+      {
+        "text": "NITRO",
+        "x": 247.25,
+        "y": 216.9937744140625,
+        "font": 3,
+        "letter": [
+          -0.949999988079071,
+          4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[19]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BEAT:upr",
+        "x": 275.25,
+        "y": 282.4888916015625,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          -56.0,
+          69.68888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[20]",
+        "scope": "global"
+      },
+      {
+        "text": "-0.95  /  +4.60",
+        "x": 247.25,
+        "y": 395.5890197753906,
+        "font": 2,
+        "letter": [
+          0.31040000915527344,
+          2.3171000480651855
+        ],
+        "size": [
+          32.0,
+          137.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FF793FFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[21]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 319.75,
+        "y": 86.4888916015625,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          1.0,
+          276.8888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[22]",
+        "scope": "global"
+      },
+      {
+        "text": "Flip Y",
+        "x": 392.75,
+        "y": 88.18875885009766,
+        "font": 2,
+        "letter": [
+          0.4131999909877777,
+          2.6828999519348145
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[23]",
+        "scope": "global"
+      },
+      {
+        "text": "Rally",
+        "x": 392.75,
+        "y": 193.6728973388672,
+        "font": 0,
+        "letter": [
+          0.949999988079071,
+          -4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[24]",
+        "scope": "global"
+      },
+      {
+        "text": "NITRO",
+        "x": 392.75,
+        "y": 263.3617858886719,
+        "font": 3,
+        "letter": [
+          0.949999988079071,
+          -4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[25]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BEAT:upr",
+        "x": 364.75,
+        "y": 352.1777648925781,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          56.0,
+          -69.68888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[26]",
+        "scope": "global"
+      },
+      {
+        "text": "+0.95  /  -4.60",
+        "x": 392.75,
+        "y": 395.5890197753906,
+        "font": 2,
+        "letter": [
+          0.31040000915527344,
+          2.3171000480651855
+        ],
+        "size": [
+          32.0,
+          137.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "64E3CDFF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[27]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 465.25,
+        "y": 86.4888916015625,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          1.0,
+          276.8888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[28]",
+        "scope": "global"
+      },
+      {
+        "text": "Flip XY",
+        "x": 538.25,
+        "y": 88.18875885009766,
+        "font": 2,
+        "letter": [
+          0.4131999909877777,
+          2.6828999519348145
+        ],
+        "size": [
+          640.0,
+          90.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "F8B970FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[29]",
+        "scope": "global"
+      },
+      {
+        "text": "Rally",
+        "x": 538.25,
+        "y": 193.6728973388672,
+        "font": 0,
+        "letter": [
+          -0.949999988079071,
+          -4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[30]",
+        "scope": "global"
+      },
+      {
+        "text": "NITRO",
+        "x": 538.25,
+        "y": 263.3617858886719,
+        "font": 3,
+        "letter": [
+          -0.949999988079071,
+          -4.599999904632568
+        ],
+        "size": [
+          28.0,
+          136.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "FFF1D8FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[31]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BEAT:upr",
+        "x": 566.25,
+        "y": 352.1777648925781,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          -56.0,
+          -69.68888854980469
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "F8B970FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[32]",
+        "scope": "global"
+      },
+      {
+        "text": "-0.95  /  -4.60",
+        "x": 538.25,
+        "y": 395.5890197753906,
+        "font": 2,
+        "letter": [
+          0.31040000915527344,
+          2.3171000480651855
+        ],
+        "size": [
+          32.0,
+          137.0
+        ],
+        "align": 2,
+        "prop": true,
+        "box": false,
+        "color": "F8B970FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[33]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_BUM:blkdot",
+        "x": 29.0,
+        "y": 380.1777648925781,
+        "font": 4,
+        "letter": [
+          0.44999998807907104,
+          1.7999999523162842
+        ],
+        "size": [
+          582.0,
+          1.244439959526062
+        ],
+        "align": 1,
+        "prop": true,
+        "box": false,
+        "color": "294952FF",
+        "boxColor": "00000080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 411,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "TDL_Text[34]",
+        "scope": "global"
+      }
+    ]
+  }
+}

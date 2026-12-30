@@ -1,0 +1,822 @@
+{
+  "name": "Рамки и нули",
+  "width": 1280,
+  "height": 720,
+  "clear": "0A1F28FF",
+  "encoding": "cp1251",
+  "layers": [
+    {
+      "name": "Флаг · 1/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 1/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 28.0,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/2",
+      "text": "LD_BUM:blkdot",
+      "x": 34.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 2/4",
+      "text": "LD_BUM:blkdot",
+      "x": 44.0,
+      "y": 34.22222,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/1",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/3",
+      "text": "LD_BUM:blkdot",
+      "x": 39.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Флаг · 3/5",
+      "text": "LD_BUM:blkdot",
+      "x": 49.0,
+      "y": 40.44444,
+      "font": 4,
+      "size": [
+        5.0,
+        6.22222
+      ],
+      "color": "64E3CDFF",
+      "shadow": 0
+    },
+    {
+      "name": "Серия",
+      "text": "BOX GEOMETRY",
+      "x": 64.5,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Раздел",
+      "text": "ALIGNMENT   /   ZERO   /   SIGN",
+      "x": 611.0,
+      "y": 26.62641,
+      "font": 2,
+      "letter": [
+        0.2905,
+        2.0732
+      ],
+      "color": "95B4B5FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        0,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · сверху",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 61.6,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Выравнивание · DEFAULT",
+      "text": "Ocean Sprint",
+      "x": 31.25,
+      "y": 90.61111,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 0,
+      "shadow": 0,
+      "size": [
+        372.375,
+        26.625
+      ],
+      "box": true,
+      "boxColor": "102D36FF"
+    },
+    {
+      "name": "Значение · DEFAULT",
+      "text": "00",
+      "x": 423.5,
+      "y": 89.5947,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Режим · DEFAULT",
+      "text": "DEFAULT",
+      "x": 480.5,
+      "y": 89.23019,
+      "font": 2,
+      "letter": [
+        0.338,
+        2.1951
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Выравнивание · LEFT",
+      "text": "Ocean Sprint",
+      "x": 31.25,
+      "y": 126.7,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        372.375,
+        26.625
+      ],
+      "box": true,
+      "boxColor": "21414AFF"
+    },
+    {
+      "name": "Значение · LEFT",
+      "text": "01",
+      "x": 423.5,
+      "y": 125.68358,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Режим · LEFT",
+      "text": "LEFT",
+      "x": 480.5,
+      "y": 125.31908,
+      "font": 2,
+      "letter": [
+        0.338,
+        2.1951
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Выравнивание · CENTER",
+      "text": "Ocean Sprint",
+      "x": 201.875,
+      "y": 162.78889,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        341.125
+      ],
+      "box": true,
+      "boxColor": "102D36FF"
+    },
+    {
+      "name": "Значение · CENTER",
+      "text": "02",
+      "x": 423.5,
+      "y": 161.77247,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Режим · CENTER",
+      "text": "CENTER",
+      "x": 480.5,
+      "y": 161.40797,
+      "font": 2,
+      "letter": [
+        0.338,
+        2.1951
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Выравнивание · RIGHT",
+      "text": "Ocean Sprint",
+      "x": 372.25,
+      "y": 198.87778,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 3,
+      "shadow": 0,
+      "size": [
+        32.125,
+        26.625
+      ],
+      "box": true,
+      "boxColor": "21414AFF"
+    },
+    {
+      "name": "Значение · RIGHT",
+      "text": "03",
+      "x": 423.5,
+      "y": 197.86136,
+      "font": 3,
+      "letter": [
+        0.4491,
+        2.1905
+      ],
+      "color": "FF793FFF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Режим · RIGHT",
+      "text": "RIGHT",
+      "x": 480.5,
+      "y": 197.49686,
+      "font": 2,
+      "letter": [
+        0.338,
+        2.1951
+      ],
+      "color": "FFF1D8FF",
+      "align": 1,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель · центр",
+      "text": "LD_BUM:blkdot",
+      "x": 29.0,
+      "y": 243.91111,
+      "font": 4,
+      "size": [
+        582.0,
+        1.24444
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "Параметр · LETTER X",
+      "text": "LETTER X",
+      "x": 101.75,
+      "y": 262.45647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "LETTER X · Минус",
+      "text": "Sprint",
+      "x": 101.75,
+      "y": 305.56264,
+      "font": 1,
+      "letter": [
+        -0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · LETTER X · Минус",
+      "text": "-0.5375",
+      "x": 101.75,
+      "y": 335.7624,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "LETTER X · Ноль",
+      "text": "Sprint",
+      "x": 101.75,
+      "y": 370.27375,
+      "font": 1,
+      "letter": [
+        0,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · LETTER X · Ноль",
+      "text": "0",
+      "x": 101.75,
+      "y": 400.47352,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "64E3CDFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Параметр · LETTER Y",
+      "text": "LETTER Y",
+      "x": 247.25,
+      "y": 262.45647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель 1",
+      "text": "LD_BUM:blkdot",
+      "x": 174.25,
+      "y": 264.44444,
+      "font": 4,
+      "size": [
+        1.0,
+        148.71111
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "LETTER Y · Минус",
+      "text": "Sprint",
+      "x": 247.25,
+      "y": 327.23736,
+      "font": 1,
+      "letter": [
+        0.5375,
+        -2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · LETTER Y · Минус",
+      "text": "-2.21875",
+      "x": 247.25,
+      "y": 335.7624,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "LETTER Y · Ноль",
+      "text": "Sprint",
+      "x": 247.25,
+      "y": 381.11111,
+      "font": 1,
+      "letter": [
+        0.5375,
+        0
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · LETTER Y · Ноль",
+      "text": "0",
+      "x": 247.25,
+      "y": 400.47352,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "64E3CDFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Параметр · SIZE X",
+      "text": "SIZE X",
+      "x": 392.75,
+      "y": 262.45647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель 2",
+      "text": "LD_BUM:blkdot",
+      "x": 319.75,
+      "y": 264.44444,
+      "font": 4,
+      "size": [
+        1.0,
+        148.71111
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "SIZE X · Минус",
+      "text": "Sprint",
+      "x": 392.75,
+      "y": 305.56264,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        -26.625,
+        106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · SIZE X · Минус",
+      "text": "-26.625",
+      "x": 392.75,
+      "y": 335.7624,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "SIZE X · Ноль",
+      "text": "Sprint",
+      "x": 392.75,
+      "y": 370.27375,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        0,
+        106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · SIZE X · Ноль",
+      "text": "0",
+      "x": 392.75,
+      "y": 400.47352,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "64E3CDFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Параметр · SIZE Y",
+      "text": "SIZE Y",
+      "x": 538.25,
+      "y": 262.45647,
+      "font": 2,
+      "letter": [
+        0.3005,
+        1.9512
+      ],
+      "color": "95B4B5FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "Разделитель 3",
+      "text": "LD_BUM:blkdot",
+      "x": 465.25,
+      "y": 264.44444,
+      "font": 4,
+      "size": [
+        1.0,
+        148.71111
+      ],
+      "color": "294952FF",
+      "shadow": 0
+    },
+    {
+      "name": "SIZE Y · Минус",
+      "text": "Sprint",
+      "x": 538.25,
+      "y": 305.56264,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        -106.5
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · SIZE Y · Минус",
+      "text": "-106.5",
+      "x": 538.25,
+      "y": 335.7624,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "FF793FFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    },
+    {
+      "name": "SIZE Y · Ноль",
+      "text": "Sprint",
+      "x": 538.25,
+      "y": 370.27375,
+      "font": 1,
+      "letter": [
+        0.5375,
+        2.21875
+      ],
+      "color": "FFF1D8FF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        26.625,
+        0
+      ],
+      "box": true,
+      "boxColor": "21414AFF",
+      "selectable": true
+    },
+    {
+      "name": "Подпись · SIZE Y · Ноль",
+      "text": "0",
+      "x": 538.25,
+      "y": 400.47352,
+      "font": 1,
+      "letter": [
+        0.3134,
+        1.641
+      ],
+      "color": "64E3CDFF",
+      "align": 2,
+      "shadow": 0,
+      "size": [
+        640,
+        90
+      ]
+    }
+  ]
+}

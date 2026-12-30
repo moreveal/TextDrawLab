@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="tdlab" content="@TOKEN@"><title>TextDraw Lab</title>
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/lab.css"><script defer src="/lab.js"></script>
+</head><body>
+<header>
+ <div class="brand"><img src="/mark.svg" alt=""><b>TextDraw <span>Lab</span></b></div>
+ <div class="divider"></div>
+ <div class="chooser"><span data-icon="stack"></span><select id="scene" aria-label="Сцена"></select></div>
+ <button id="empty" title="Пустая сцена" data-icon="plus"></button>
+ <div class="spacer"></div>
+ <button id="undo" data-icon="undo" title="Отменить · Ctrl Z"></button><button id="redo" data-icon="redo" title="Повторить · Ctrl Y"></button>
+ <div class="divider"></div>
+ <button id="load" data-icon="folder">Открыть</button><button id="save" data-icon="save">JSON</button>
+ <button id="code" data-icon="code">Pawn</button>
+ <button id="png" class="primary" data-icon="down">PNG</button>
+ <button id="help" data-icon="help" title="Справка"></button>
+</header>
+<main>
+ <aside class="left">
+  <div class="bar"><strong>Слои</strong><small id="count"></small><i class="spacer"></i><button id="add" data-icon="plus" title="Новый слой"></button></div>
+  <div class="search"><span data-icon="search"></span><input id="find" placeholder="Поиск по слоям" aria-label="Поиск слоёв"></div>
+  <div id="layers"></div>
+  <div class="bar bottom"><button id="earlier" data-icon="up" title="Рисовать раньше"></button><button id="later" data-icon="arrowdown" title="Рисовать позже"></button><i class="spacer"></i><button id="copy" data-icon="copy" title="Дублировать · Ctrl D"></button><button id="remove" data-icon="trash" title="Удалить · Delete"></button></div>
+ </aside>
+ <section class="center">
+  <div class="toolbar">
+   <select id="res" title="Разрешение буфера"></select>
+   <div class="divider"></div>
+   <button id="less" data-icon="minus" title="Уменьшить"></button><button id="scale" title="Вписать в окно"></button><button id="more" data-icon="plus" title="Увеличить"></button>
+   <button id="actual" title="Пиксель в пиксель">1:1</button>
+   <div class="spacer"></div>
+   <button id="grid" data-icon="grid" title="Сетка GTA · G"></button>
+   <button id="bounds" data-icon="rect" title="Подложка и зона выбора · B"></button>
+   <button id="hover" data-icon="pointer" title="Проверка наведения · H"></button>
+   <button id="full" data-icon="full" title="Весь экран · F"></button>
+  </div>
+  <div id="workspace">
+   <div id="frame"><canvas id="surface"></canvas><canvas id="overlay"></canvas></div>
+   <div id="busy" hidden></div>
+   <div id="legend" hidden><span>Геометрия</span><span>Зона выбора R4</span></div>
+   <div id="message" hidden></div>
+  </div>
+  <div class="strip">
+   <span id="coords">X — &nbsp; Y —</span><span id="rgb"></span>
+   <span class="spacer"></span><span id="perf"></span>
+   <label title="Цвет фона кадра">Фон<input id="clear" type="color"></label>
+  </div>
+  <section class="inspector">
+   <div class="measurebar">
+    <strong>Инспектор</strong>
+    <small class="offline" title="Рендер из локальных данных без запуска игры">Автономный рендер</small>
+    <div class="spacer"></div>
+    <button id="trace" title="Сохранить вершины и индексы Im2D" data-icon="file">Im2D</button>
+   </div>
+   <div id="stats"></div><div id="note"></div>
+  </section>
+ </section>
+ <aside class="right">
+  <div class="bar"><strong>Свойства</strong><span class="spacer"></span><span class="mono" id="selectedId"></span></div>
+  <div id="props"></div>
+ </aside>
+</main>
+<footer>
+ <span id="dot"></span><span id="status">Подготовка рендера</span><div class="divider"></div><span id="gpu"></span>
+ <span class="spacer"></span><button id="fontStatus" title="Шрифт и поддержка кириллицы"></button>
+ <label>Кодировка <select id="encoding">
+  <option value="sanltd">SanLtd</option><option>cp1251</option><option>cp1252</option><option>latin1</option><option>utf-8</option><option value="translit">Транслит</option>
+ </select></label>
+ <div class="divider"></div><span class="version">GTA SA 1.0 US</span><span>SA-MP 0.3.7-R4</span><button id="close" title="Завершить работу стенда" data-icon="power"></button>
+</footer>
+<dialog id="modal"><div class="bar"><strong id="topic"></strong><i class="spacer"></i><button id="dismiss" data-icon="x" title="Закрыть"></button></div><div id="content"></div></dialog>
+<input type="file" id="importfile" accept=".json,.pwn,.pawn,.inc,.txt" hidden>
+<datalist id="spritelist"></datalist>
+</body></html>

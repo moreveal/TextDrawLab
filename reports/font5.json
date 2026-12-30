@@ -1,0 +1,375 @@
+{
+  "method": "RGB absolute error per channel on the union of foreground masks. Mask: pixels unequal to the slot background. Boxes are half-open.",
+  "frames": {
+    "garage": {
+      "referenceRGB": "eaa0e9aa2c97c90c35eb3c91458741d7854a90ce61b54582924046bb0b1517d4",
+      "before": {
+        "hash": "a5da3ca22d8cc8e7c3db4df5380ee152141d82af906b8cdcc9038f1d1895afe2",
+        "different": 34106,
+        "outsidePixels": 0,
+        "mae": 5.432035,
+        "absoluteRGB": 836642,
+        "models": [
+          {
+            "id": 411,
+            "rect": [
+              70,
+              204,
+              416,
+              550
+            ],
+            "referencePixels": 14213,
+            "localPixels": 14213,
+            "unionPixels": 14213,
+            "intersectionPixels": 14213,
+            "differentPixels": 13909,
+            "absoluteRGB": 363675,
+            "mae": 8.52916344191937,
+            "iou": 1.0,
+            "maxAbs": 148
+          },
+          {
+            "id": 7,
+            "rect": [
+              467,
+              204,
+              813,
+              550
+            ],
+            "referencePixels": 17552,
+            "localPixels": 17744,
+            "unionPixels": 17934,
+            "intersectionPixels": 17362,
+            "differentPixels": 15815,
+            "absoluteRGB": 288037,
+            "mae": 5.353648563250437,
+            "iou": 0.968105274896844,
+            "maxAbs": 126
+          },
+          {
+            "id": 1274,
+            "rect": [
+              864,
+              204,
+              1210,
+              550
+            ],
+            "referencePixels": 19193,
+            "localPixels": 19193,
+            "unionPixels": 19193,
+            "intersectionPixels": 19193,
+            "differentPixels": 4382,
+            "absoluteRGB": 184930,
+            "mae": 3.2117612323937546,
+            "iou": 1.0,
+            "maxAbs": 76
+          }
+        ]
+      },
+      "after": {
+        "hash": "9c5f4d2ca4ba26f2ad4d3e8e703d41e5029ff6ac043aa1820750b045e93805d9",
+        "different": 19238,
+        "outsidePixels": 0,
+        "mae": 0.988324,
+        "absoluteRGB": 151089,
+        "models": [
+          {
+            "id": 411,
+            "rect": [
+              70,
+              204,
+              416,
+              550
+            ],
+            "referencePixels": 14213,
+            "localPixels": 14213,
+            "unionPixels": 14213,
+            "intersectionPixels": 14213,
+            "differentPixels": 9570,
+            "absoluteRGB": 110876,
+            "mae": 2.6003424095311805,
+            "iou": 1.0,
+            "maxAbs": 111
+          },
+          {
+            "id": 7,
+            "rect": [
+              467,
+              204,
+              813,
+              550
+            ],
+            "referencePixels": 17552,
+            "localPixels": 17552,
+            "unionPixels": 17552,
+            "intersectionPixels": 17552,
+            "differentPixels": 6304,
+            "absoluteRGB": 26414,
+            "mae": 0.5016332421756305,
+            "iou": 1.0,
+            "maxAbs": 44
+          },
+          {
+            "id": 1274,
+            "rect": [
+              864,
+              204,
+              1210,
+              550
+            ],
+            "referencePixels": 19193,
+            "localPixels": 19193,
+            "unionPixels": 19193,
+            "intersectionPixels": 19193,
+            "differentPixels": 3364,
+            "absoluteRGB": 13799,
+            "mae": 0.2396533458378923,
+            "iou": 1.0,
+            "maxAbs": 36
+          }
+        ]
+      },
+      "reductionPercent": 81.94
+    },
+    "solo": {
+      "referenceRGB": "31c114fffe4ddf2887d2c2d5b6ce42869ae0e823f3ac476cd2e53377d918caf3",
+      "before": {
+        "hash": "94cb50481773b34ff8d1404318e0bc1b97c9aa35dc0bf182f614497afa57ce23",
+        "different": 40063,
+        "outsidePixels": 0,
+        "mae": 8.884921,
+        "absoluteRGB": 1079358,
+        "models": [
+          {
+            "id": 411,
+            "rect": [
+              300,
+              129,
+              940,
+              579
+            ],
+            "referencePixels": 40494,
+            "localPixels": 40490,
+            "unionPixels": 40494,
+            "intersectionPixels": 40490,
+            "differentPixels": 40063,
+            "absoluteRGB": 1079358,
+            "mae": 8.88492122289722,
+            "iou": 0.9999012199338173,
+            "maxAbs": 166
+          }
+        ]
+      },
+      "after": {
+        "hash": "9c57c90acda8905720372642a981633529b6cf33ecb2e9d3f9e4f8fc068755ac",
+        "different": 28391,
+        "outsidePixels": 0,
+        "mae": 2.804951,
+        "absoluteRGB": 340751,
+        "models": [
+          {
+            "id": 411,
+            "rect": [
+              300,
+              129,
+              940,
+              579
+            ],
+            "referencePixels": 40494,
+            "localPixels": 40493,
+            "unionPixels": 40494,
+            "intersectionPixels": 40493,
+            "differentPixels": 28391,
+            "absoluteRGB": 340751,
+            "mae": 2.804950527650187,
+            "iou": 0.9999753049834543,
+            "maxAbs": 124
+          }
+        ]
+      },
+      "reductionPercent": 68.43
+    }
+  },
+  "smoke": {
+    "dllSHA256": "74b622266e5c5ea395789224feb534cdaa88f62facf660b73a55b59121e2b276",
+    "slots": 32,
+    "nonEmpty": 31,
+    "zoom100Pixels": 0,
+    "mirrorDifferent": {
+      "mirrorX": 0,
+      "mirrorY": 0,
+      "mirrorBoth": 0
+    },
+    "repeatDifferent": {
+      "a": 0,
+      "flat": 0
+    },
+    "extraWarnings": [
+      "Модель 411 · автоматический цвет воспроизведён по первой комбинации carcols.dat.",
+      "Модель 411 · нет пикселей, отличных от фона. Проверьте угол и zoom."
+    ],
+    "failures": [],
+    "cells": {
+      "car": {
+        "model": 411,
+        "visible": 5625,
+        "sha256": "1400f23aa8acbd58025b78619cbffbf0a4ce31053f94047392bedbd32835d1a5"
+      },
+      "special127": {
+        "model": 411,
+        "visible": 5625,
+        "sha256": "b9056c8c738650494b18f896e4de9b8ef44ddca2f9da773f2a7434f18c0bcc11"
+      },
+      "special255": {
+        "model": 411,
+        "visible": 5625,
+        "sha256": "43f5456a2daf84ea2e25acd88279896c0b45d2578591aee0f7a4d77f6d4b015e"
+      },
+      "default": {
+        "model": 411,
+        "visible": 5625,
+        "sha256": "18154a184dce0b6e2bbd5493254ea017140b03db30a0fabe301359b1d333b4b0"
+      },
+      "bike": {
+        "model": 522,
+        "visible": 3305,
+        "sha256": "a4a6a29eb8bfcdf6650d6df0d8656c2047885559330cf9c44af6df30864d39b5"
+      },
+      "boat": {
+        "model": 430,
+        "visible": 2727,
+        "sha256": "48f42e43922b1a9874727fad10b4df909ae7cf29b0ee9f1178d74e0964b50f98"
+      },
+      "train": {
+        "model": 538,
+        "visible": 3089,
+        "sha256": "b89fe576dfe9912624eaf558b2efd43591deec6b9326b15af88ecc9947220b8d"
+      },
+      "plane": {
+        "model": 520,
+        "visible": 2153,
+        "sha256": "2c0f52ad48ae2580e0ec50dd38c13212f9ef5f20a4610e81f8ce96aff139068c"
+      },
+      "helicopter": {
+        "model": 487,
+        "visible": 2360,
+        "sha256": "089c982dc393fd909e9985434bc4edcef34a6fb200564e335f3a0ddf1e89eda2"
+      },
+      "truck": {
+        "model": 403,
+        "visible": 7475,
+        "sha256": "82833ec2d3368540c3daafdfd1231f4acded58723c2b06c7b04fce00fd0dedd8"
+      },
+      "van": {
+        "model": 482,
+        "visible": 7215,
+        "sha256": "764de0eee48439588051701e1009edac2107042e6f32cf23651ac2a16225865a"
+      },
+      "bicycle": {
+        "model": 481,
+        "visible": 1699,
+        "sha256": "79b55ef96e0446d44b04cd367954d005aa3a94f72ce0b5635901f7225ebb7a69"
+      },
+      "ped7": {
+        "model": 7,
+        "visible": 6236,
+        "sha256": "ee4567c7268e3939a0dd9625597d6bdc8a96068fc89c4efaabc9c05f0a5c2358"
+      },
+      "ped162": {
+        "model": 162,
+        "visible": 4763,
+        "sha256": "8110e1bd2f33187a4c4497aab92bc3de205386ae3f34862083736e581ea2c2c5"
+      },
+      "cj": {
+        "model": 0,
+        "visible": 5430,
+        "sha256": "56f76009dcc3f8364f3e8ac2a9f3f5eeac7b0fd349960bae74e0a019837bdf3f"
+      },
+      "police": {
+        "model": 280,
+        "visible": 5614,
+        "sha256": "1c08ecec8852508229a8602361a82dbbee6898f8319c37dd6c5c31872391b3d3"
+      },
+      "deagle": {
+        "model": 348,
+        "visible": 3405,
+        "sha256": "51c4afa2d5af35af6577ff725925aebe636e02497d8a89fcae7b7ccf89626aa7"
+      },
+      "m4": {
+        "model": 356,
+        "visible": 2229,
+        "sha256": "bbcc790dd345073858ffb6353aa67810b9c9e50fa539158dcd13085169900434"
+      },
+      "light": {
+        "model": 18646,
+        "visible": 6614,
+        "sha256": "df0892b4646b483f41f1fa7c21091a5bebb297067885eb17226021ba89570b9d"
+      },
+      "vest": {
+        "model": 19142,
+        "visible": 8050,
+        "sha256": "15f47a1cf18e62e66a7e27b13dc58c68be15325effda59dcc74b05cdd1430b9f"
+      },
+      "normal": {
+        "model": 411,
+        "visible": 5630,
+        "sha256": "1053bb934ec4196d3cf4395d8ec064057c8efd992702298bfba5f812298e4e21"
+      },
+      "selected": {
+        "model": 411,
+        "visible": 5630,
+        "sha256": "f16c08cb4e9466a65c78526a9567c52391effdad1664ab194e4904007266b470"
+      },
+      "mirrorX": {
+        "model": 411,
+        "visible": 5630,
+        "sha256": "e6a2ed02928ed0f590f64b608f659bbd76465c6ec00eaa45cfcd323f2e973d9b"
+      },
+      "mirrorY": {
+        "model": 411,
+        "visible": 5630,
+        "sha256": "d37a3fe73f3f075158073dcb6be564f58443432d74abaa6d3fc93351058918ed"
+      },
+      "zoomClose": {
+        "model": 411,
+        "visible": 40000,
+        "sha256": "0ecea523ebd27e4237d846c61be4a1f70b9e75033c1e9afb26528d820010b636"
+      },
+      "zoomFar": {
+        "model": 411,
+        "visible": 0,
+        "sha256": "b9ce164d30e4101b009fe4be765a070593cfbdd48f897853de159a8c177fabe8"
+      },
+      "zoomSmall": {
+        "model": 7,
+        "visible": 16789,
+        "sha256": "4d1dc045237cfbb69457464acde30b80e9d18fbdfb2ffc49710b6d10345bd7c3"
+      },
+      "zoomBig": {
+        "model": 411,
+        "visible": 13,
+        "sha256": "f7fb1c4ddc9e2db8b92ca1b0004baaf41d434336ea29f9ca6338706439f07383"
+      },
+      "object": {
+        "model": 1274,
+        "visible": 7873,
+        "sha256": "6c94f27f84ef68a7a5672e90df72f3b7bc85d6fb3a41a4aa74a90eefec3f42a2"
+      },
+      "cjAlpha": {
+        "model": 0,
+        "visible": 5433,
+        "sha256": "e63fbdcd7a31a65599a737e03db5767448a9ff81cba97bcfce5ba3d698aebe8c"
+      },
+      "pedAlpha": {
+        "model": 7,
+        "visible": 6240,
+        "sha256": "e05aabd91c2a97a2ddd4255951d97e0d62feb679e55b907af54fe7bd106950b6"
+      },
+      "mirrorBoth": {
+        "model": 411,
+        "visible": 5630,
+        "sha256": "b2f271a87f23181e5ebe41fc282932df4f2c988977bcaf7f3d55f25b5dd0eea4"
+      }
+    }
+  }
+}

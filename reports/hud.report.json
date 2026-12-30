@@ -1,0 +1,540 @@
+{
+  "layers": [
+    {
+      "id": 0,
+      "pos": [
+        346.0,
+        268.39288330078125
+      ],
+      "rect": [
+        346.0,
+        268.39288330078125,
+        934.0,
+        451.6071472167969
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        346,
+        268,
+        934,
+        451
+      ],
+      "text": "LD_SPAC:white",
+      "bytes": 13,
+      "resolved": "",
+      "name": "Panel[0]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        173.0,
+        167.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 1,
+      "pos": [
+        346.0,
+        268.39288330078125
+      ],
+      "rect": [
+        346.0,
+        268.39288330078125,
+        354.0,
+        451.6071472167969
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        346,
+        268,
+        354,
+        451
+      ],
+      "text": "LD_SPAC:white",
+      "bytes": 13,
+      "resolved": "",
+      "name": "Panel[1]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        173.0,
+        167.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 2,
+      "pos": [
+        388.0,
+        295.7142639160156
+      ],
+      "rect": null,
+      "lines": [
+        [
+          388.0,
+          295.7142639160156,
+          14
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        388,
+        295,
+        2560,
+        2855
+      ],
+      "text": "VEHICLE HEALTH",
+      "bytes": 14,
+      "resolved": "VEHICLE HEALTH",
+      "name": "Panel[2]",
+      "scope": "global",
+      "font": 2,
+      "inputXY": [
+        194.0,
+        184.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 3,
+      "pos": [
+        388.0,
+        364.8214416503906
+      ],
+      "rect": [
+        388.0,
+        364.8214416503906,
+        892.0,
+        377.6785888671875
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        388,
+        364,
+        892,
+        376
+      ],
+      "text": "LD_SPAC:white",
+      "bytes": 13,
+      "resolved": "",
+      "name": "Panel[3]",
+      "scope": "global",
+      "font": 4,
+      "inputXY": [
+        194.0,
+        227.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 4,
+      "pos": [
+        892.0,
+        292.4999694824219
+      ],
+      "rect": null,
+      "lines": [
+        [
+          814.239990234375,
+          292.4999694824219,
+          3
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        -776,
+        292,
+        892,
+        2852
+      ],
+      "text": "76%",
+      "bytes": 3,
+      "resolved": "76%",
+      "name": "Health[playerid][0]",
+      "scope": "player",
+      "font": 2,
+      "inputXY": [
+        446.0,
+        182.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 5,
+      "pos": [
+        892.0,
+        364.8214416503906
+      ],
+      "rect": [
+        892.0,
+        364.8214416503906,
+        508.9599914550781,
+        377.6785888671875
+      ],
+      "lines": [],
+      "drawn": true,
+      "hit": [
+        892,
+        364,
+        508,
+        376
+      ],
+      "text": "LD_SPAC:white",
+      "bytes": 13,
+      "resolved": "",
+      "name": "Health[playerid][1]",
+      "scope": "player",
+      "font": 4,
+      "inputXY": [
+        446.0,
+        227.0
+      ],
+      "selectable": false
+    },
+    {
+      "id": 6,
+      "pos": [
+        388.0,
+        395.35711669921875
+      ],
+      "rect": null,
+      "lines": [
+        [
+          388.0,
+          395.35711669921875,
+          18
+        ]
+      ],
+      "drawn": true,
+      "hit": [
+        388,
+        395,
+        2560,
+        2955
+      ],
+      "text": "INFERNUS   /   411",
+      "bytes": 18,
+      "resolved": "INFERNUS   /   411",
+      "name": "Health[playerid][2]",
+      "scope": "player",
+      "font": 2,
+      "inputXY": [
+        194.0,
+        246.0
+      ],
+      "selectable": false
+    }
+  ],
+  "near": 0.29999998211860657,
+  "missing": [],
+  "ms": 10.34,
+  "adapter": "NVIDIA GeForce RTX 5070",
+  "batches": 5,
+  "quads": 32,
+  "previewWarnings": [],
+  "totalMs": 20.69,
+  "warnings": [],
+  "ok": true,
+  "png": "reports/hud.png",
+  "report": "reports/hud.report.json",
+  "width": 1280,
+  "height": 720,
+  "channels": "RGB",
+  "counts": {
+    "total": 7,
+    "visible": 7,
+    "globalTD": 4,
+    "playerTD": 3,
+    "textures": 4
+  },
+  "pixelSHA256": "6066fc8e844fa6510a3d80eecf3c285bbbd999ac3261f67dd528a12809b38049",
+  "id": "hud",
+  "elapsedMs": 79.1,
+  "game": "$TDLAB_GAME",
+  "mode": "offline",
+  "scene": {
+    "name": "Pawn",
+    "width": 1280,
+    "height": 720,
+    "clear": "263742FF",
+    "encoding": "cp1251",
+    "layers": [
+      {
+        "text": "LD_SPAC:white",
+        "x": 173.0,
+        "y": 167.0,
+        "font": 4,
+        "letter": [
+          0.48,
+          1.12
+        ],
+        "size": [
+          294.0,
+          114.0
+        ],
+        "align": 0,
+        "prop": true,
+        "box": false,
+        "color": "0B2029FF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 2,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Panel[0]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_SPAC:white",
+        "x": 173.0,
+        "y": 167.0,
+        "font": 4,
+        "letter": [
+          0.48,
+          1.12
+        ],
+        "size": [
+          4.0,
+          114.0
+        ],
+        "align": 0,
+        "prop": true,
+        "box": false,
+        "color": "5DDBCCFF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 2,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Panel[1]",
+        "scope": "global"
+      },
+      {
+        "text": "VEHICLE HEALTH",
+        "x": 194.0,
+        "y": 184.0,
+        "font": 2,
+        "letter": [
+          0.4300000071525574,
+          2.299999952316284
+        ],
+        "size": [
+          1280.0,
+          1280.0
+        ],
+        "align": 0,
+        "prop": true,
+        "box": false,
+        "color": "FFF0D7FF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Panel[2]",
+        "scope": "global"
+      },
+      {
+        "text": "LD_SPAC:white",
+        "x": 194.0,
+        "y": 227.0,
+        "font": 4,
+        "letter": [
+          0.48,
+          1.12
+        ],
+        "size": [
+          252.0,
+          8.0
+        ],
+        "align": 0,
+        "prop": true,
+        "box": false,
+        "color": "233F4AFF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 2,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Panel[3]",
+        "scope": "global"
+      },
+      {
+        "text": "76%",
+        "x": 446.0,
+        "y": 182.0,
+        "font": 2,
+        "letter": [
+          0.47999998927116394,
+          2.5999999046325684
+        ],
+        "size": [
+          1280.0,
+          1280.0
+        ],
+        "align": 3,
+        "prop": false,
+        "box": false,
+        "color": "5DDBCCFF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Health[playerid][0]",
+        "scope": "player"
+      },
+      {
+        "text": "LD_SPAC:white",
+        "x": 446.0,
+        "y": 227.0,
+        "font": 4,
+        "letter": [
+          0.48,
+          1.12
+        ],
+        "size": [
+          -191.52000427246094,
+          8.0
+        ],
+        "align": 0,
+        "prop": true,
+        "box": false,
+        "color": "5DDBCCFF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 2,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Health[playerid][1]",
+        "scope": "player"
+      },
+      {
+        "text": "INFERNUS   /   411",
+        "x": 194.0,
+        "y": 246.0,
+        "font": 2,
+        "letter": [
+          0.25999999046325684,
+          1.399999976158142
+        ],
+        "size": [
+          1280.0,
+          1280.0
+        ],
+        "align": 0,
+        "prop": true,
+        "box": false,
+        "color": "92B1B6FF",
+        "boxColor": "80808080",
+        "background": "000000FF",
+        "shadow": 0,
+        "outline": 0,
+        "selectable": false,
+        "selected": false,
+        "hover": "FFE081FF",
+        "model": 0,
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zoom": 1.0,
+        "vehicle": [
+          -1,
+          -1
+        ],
+        "visible": true,
+        "name": "Health[playerid][2]",
+        "scope": "player"
+      }
+    ]
+  }
+}
