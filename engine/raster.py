@@ -83,7 +83,7 @@ class Library:
         self.assets={}
         self.names=[]
         self.files["ps2btns"]=self.game/"models/pcbtns.txd"
-        # A TXD on disk does not imply a resident R4 dictionary. These are the
+        # A TXD on disk does not imply a resident R5-1 dictionary. These are the
         # named banks available to this clean debug profile in addition to LD_*.
         self.files["pcbtns"]=self.game/"models/pcbtns.txd"  # internal font icons only
         for f in sorted((self.game/'models/txd').glob('*.txd')):

@@ -1,12 +1,12 @@
 # Build TextDrawLab on Windows x64
 
-The [portable ZIP](https://github.com/moreveal/TextDrawLab/releases/download/v1.0.0/TextDrawLab-win64.zip) already includes the launcher, rasterizer and Python runtime. GitHub's automatic source archives contain the code and build scripts. They exclude the portable runtime, native binaries and all game files.
+The [portable ZIP](https://github.com/moreveal/TextDrawLab/releases/download/v1.1.0/TextDrawLab-win64.zip) already includes the launcher, rasterizer and Python runtime. GitHub's automatic source archives contain the code and build scripts. They exclude the portable runtime, native binaries and all game files.
 
 ## Prerequisites
 
 - CPython 3.14.2 x64 from the Windows installer with the standard library, DLLs and pip. Use the same interpreter for every command.
 - Visual Studio Build Tools with the MSVC x64 tools, Windows SDK and Visual Studio Installer (including vswhere).
-- A local GTA SA 1.0 US installation with SA-MP 0.3.7 R4 files for image tests. A separate SanLtd folder enables the Russian font tests. Neither is needed to compile the native code.
+- A local GTA SA 1.0 US installation with SA-MP 0.3.7 R5-1 files for image tests. A separate SanLtd folder enables the Russian font tests. Neither is needed to compile the native code.
 
 ## Build from a clean checkout
 

@@ -2,13 +2,13 @@
 
 Preview open.mp and SA-MP TextDraws from Pawn or JSON on Windows x64. Each render produces a PNG and a JSON report with layer names, screen coordinates, line breaks, rectangles, and click targets. You can check a layout without starting GTA, a client, or a server.
 
-**[Download TextDrawLab v1.0.0 for Windows x64](https://github.com/moreveal/TextDrawLab/releases/download/v1.0.0/TextDrawLab-win64.zip)** · [Release notes](CHANGELOG.md) · [Building from source](BUILDING.md) · [Automation guide](AI.md)
+**[Download TextDrawLab v1.1.0 for Windows x64](https://github.com/moreveal/TextDrawLab/releases/download/v1.1.0/TextDrawLab-win64.zip)** · [Release notes](CHANGELOG.md) · [Building from source](BUILDING.md) · [Automation guide](AI.md)
 
 **[Pawn API guide](OPENMP.md)** · The default export uses open.mp. Choose the legacy SA-MP profile in the editor or pass `--api samp` to the CLI. Both profiles target a standard SA-MP rendering client.
 
 ## Render your first frame
 
-You need Windows x64, Direct3D 9, and a local installation of **GTA San Andreas 1.0 US (Hoodlum) with SA-MP 0.3.7-R4**. The renderer checks the SHA-256 hashes of `gta_sa.exe` and `samp.dll` because the layout routines have build-specific addresses. If either check fails, compare your files with the `files` section of the [verification report](reports/verification.json).
+You need Windows x64, Direct3D 9, and a local installation of **GTA San Andreas 1.0 US (Hoodlum) with SA-MP 0.3.7-R5-1**. The renderer checks the SHA-256 hashes of `gta_sa.exe` and `samp.dll` because the layout routines have build-specific addresses. This release supports the standard R5-1 DLL. The [R5 port notes](R5.md) list both hashes and explain the comparison suite.
 
 Extract the whole ZIP to a writable folder outside the game installation. Keep the bundled Python runtime beside the executable. No separate Python or pip installation is required. Open PowerShell in the folder containing `TextDrawLab.exe` and run these commands.
 
@@ -69,7 +69,7 @@ See [Cyrillic and Pawn byte literals](AI.md#cyrillic-and-pawn-byte-literals) for
 
 ## Verification and limits
 
-The [recorded verification run](reports/verification.json) compared each frame with SA-MP R4 at the same size and background color. The suite checks SHA-256 hashes of uncompressed RGB pixels, Im2D vertex counts, and batch counts. PNG compression has no effect on the comparison.
+The [reference captures](reports/verification.json) were made under R4. Offline R5-1 rendering reproduced all 91 2D reference frames. Model comparisons below describe the historical R4 baseline. The suite checks SHA-256 hashes of uncompressed RGB pixels, Im2D vertex counts, and batch counts. PNG compression has no effect on the comparison.
 
 | Scene type | Exact matches | Pixels compared |
 | --- | ---: | ---: |

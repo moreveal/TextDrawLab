@@ -42,7 +42,9 @@ class App:
             return dict(scene=normalized(scene),notes=[])
         if route not in ('pawn','trace','render'):raise SceneError('Нет такого действия')
         s=normalized(data['scene'])
-        if route=='pawn':return dict(code=pawn.dumps(s,player=bool(data.get('player')),api=data.get('api','openmp')))
+        if route == 'pawn':
+            scope = None if data.get('scope') == 'mixed' else bool(data.get('player'))
+            return dict(code=pawn.dumps(s, player=scope, api=data.get('api', 'openmp')))
         if route=='trace':
             _,info=r.render(s)
             return dict(near=info['near'],layers=info['layers'],batches=geometry(r.batches))

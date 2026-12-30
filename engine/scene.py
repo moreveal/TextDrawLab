@@ -3,6 +3,7 @@ from __future__ import annotations
 from .localize import ENCODINGS, game_bytes
 import math
 import os
+import re
 import struct
 from pathlib import Path
 
@@ -85,6 +86,24 @@ def normalized(scene):
     if sum(d['font']>=4 and d['visible'] for d in layers)>200:raise SceneError('В одном кадре не более 200 спрайтов и моделей')
     return dict(name=str(scene.get('name','Scene'))[:128],width=w,height=h,clear=rgba(scene.get('clear','192332FF')).hex().upper(),
                 encoding=enc,layers=layers)
+
+def text_issues(raw: bytes) -> list[str]:
+    """Check the wire bytes that the client reads, including formatted text."""
+    issues = []
+    if not raw:
+        issues.append("empty TextDraw string")
+    if len(raw) >= 800:
+        issues.append("TextDraw string exceeds 799 bytes")
+    if raw.count(b"~") % 2:
+        issues.append("unpaired tilde in TextDraw string")
+    if b"~" in raw[255:]:
+        issues.append("TextDraw format tag at or after byte 255")
+    if b"~k~" in raw.lower() and len(raw) > 255:
+        issues.append("control key tag in a string longer than 255 bytes")
+    if any(len(part) > 23 for part in re.findall(rb"~([^~]*)~", raw)):
+        issues.append("TextDraw format tag exceeds 23 bytes")
+    return issues
+
 
 def encoded(d,encoding):
     # Texture names and previews are identifiers, never localized labels.

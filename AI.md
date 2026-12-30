@@ -2,7 +2,7 @@
 
 Use this guide to preview a Pawn change, inspect the result, and check it against a known frame. Keep the Pawn file as the source of truth. Render one concrete player state at a time, read the warnings and geometry, then open the PNG before editing again. The CLI works without a browser, a Pawn compiler, a running game, or a server.
 
-[Download v1.0.0 for Windows x64](https://github.com/moreveal/TextDrawLab/releases/download/v1.0.0/TextDrawLab-win64.zip) · [Requirements and setup](README.md#render-your-first-frame) · [Building from source](BUILDING.md) · [Release notes](CHANGELOG.md)
+[Download v1.1.0 for Windows x64](https://github.com/moreveal/TextDrawLab/releases/download/v1.1.0/TextDrawLab-win64.zip) · [Requirements and setup](README.md#render-your-first-frame) · [Building from source](BUILDING.md) · [Release notes](CHANGELOG.md)
 
 ## Render a file or read stdin
 
@@ -180,7 +180,7 @@ The reply lists exported files in `previews`. Each visible model has a `preview`
 
 | Preview field | Meaning |
 | --- | --- |
-| `model`, `kind` | Effective ID after R4 substitutions and the model type. The original ID is in `scene.layers[id].model`. |
+| `model`, `kind` | Effective ID after client model substitutions and the model type. The original ID is in `scene.layers[id].model`. |
 | `origin`, `sphere` | Camera-relative position and bounding sphere. If an object has no COL data, the renderer estimates the sphere from DFF vertices. |
 | `resolution`, `bounds` | Tile side length and the foreground bounds. The left and top edges are inclusive, the right and bottom edges exclusive. An empty tile has `bounds=null`. |
 | `changedPixels`, `touchesEdge` | Pixels that differ from the background and whether any reach the tile edge. Edge contact alone cannot establish clipping. |

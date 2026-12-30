@@ -94,7 +94,7 @@ action('earlier',()=>move(sel,sel-1));action('later',()=>move(sel,sel+1));
 action('remove',()=>{if(!cur())return;step();S.layers.splice(sel,1);sel=Math.max(0,Math.min(sel,S.layers.length-1));list();props();changed()});
 action('copy',()=>{if(!cur()||S.layers.length>=2304)return;step();let d=clone(cur());d.name+=' · копия';d.y+=8;S.layers.splice(sel+1,0,d);choose(sel+1,true);changed()});
 action('add',()=>{modal('Новый слой','<div class="row">'+['Текст','Спрайт','Модель'].map((l,i)=>'<button data-add="'+[1,4,5][i]+'">'+icon(['text','image','cube'][i])+l+'</button>').join('')+'</div><p>Модели строятся локально. Превью 3D приблизительное, соответствие игре не подтверждено.</p>');
- all('[data-add]').forEach(b=>b.onclick=()=>{dismiss();if(S.layers.length>=2304)return toast('Пул R4 заполнен');step();let d=clone(config.defaults),font=+b.dataset.add;Object.assign(d,{name:types[font]+' '+S.layers.length,font,text:font===4?'LD_SPAC:white':font===5?'_':'San Andreas',letter:[.5,2],align:2,size:font===1?[30,280]:[120,120],x:font===1?320:260,y:font===1?210:164,rotation:[-12,0,-34]});S.layers.push(d);$('find').value='';choose(S.layers.length-1,true);changed()})});
+ all('[data-add]').forEach(b=>b.onclick=()=>{dismiss();if(S.layers.length>=2304)return toast('Пул TextDraw заполнен');step();let d=clone(config.defaults),font=+b.dataset.add;Object.assign(d,{name:types[font]+' '+S.layers.length,font,text:font===4?'LD_SPAC:white':font===5?'_':'San Andreas',letter:[.5,2],align:2,size:font===1?[30,280]:[120,120],x:font===1?320:260,y:font===1?210:164,rotation:[-12,0,-34]});S.layers.push(d);$('find').value='';choose(S.layers.length-1,true);changed()})});
 action('empty',()=>change({...S,name:'Новая сцена',layers:[],encoding:config.defaultEncoding}));
 $('scene').onchange=e=>{const it=config.scenes[+e.target.value];if(it)change(it.scene)};
 const resolutions=['640x448','640x480','800x600','1024x768','1280x720','1280x800','1280x1024','1366x768','1440x900','1600x900','1920x1080','1920x1200','2560x1080','2560x1440','3440x1440','3840x2160','1080x1920'];
@@ -123,6 +123,7 @@ function props(keep=false){
  if(d.font===4)str+=line('Словарь и текстура')+'<input data-k="text" aria-label="Текстура" list="spritelist" spellcheck="false" value="'+esc(editorText(d.text))+'">';
  str+=line('Font','<small>'+types[d.font]+'</small>')+'<div class="seg">'+types.map((t,i)=>'<button data-font="'+i+'" title="'+t+'" class="'+(d.font===i?'on':'')+'">'+i+'</button>').join('')+'</div>';
  let html=section(str);
+ html+=section(line('Тип', '<select data-k="scope" aria-label="Тип TextDraw"><option value="global"'+(d.scope!=='player'?' selected':'')+'>Глобальный TD</option><option value="player"'+(d.scope==='player'?' selected':'')+'>Персональный PTD</option></select>'));
  html+=section(heading('Положение'),pair(field('x','X',.25),field('y','Y',.25)),text?line('Выравнивание','<div class="seg compact">'+['left','center','right'].map((a,i)=>'<button data-align="'+(i+1)+'" class="'+((d.align||1)===i+1?'on':'')+'" title="'+['Слева','По центру','Справа'][i]+'">'+icon(a)+'</button>').join('')+'</div>'):'');
  if(text)html+=section(heading('Буквы'),line('LetterSize'),pair(field('letter.0','W',.01),field('letter.1','H',.01)),toggle('prop','Proportional'),tint('color','Цвет текста'),pair(field('outline','Контур',1,0,255),field('shadow','Тень',1,0,255)),tint('background','Контур и тень'));
  html+=section(heading(text?'Подложка и выбор':'Геометрия'),line('TextSize'),pair(field('size.0','X',.5),field('size.1','Y',.5)),text?toggle('box','UseBox')+tint('boxColor','Цвет бокса'):tint('color','Цвет спрайта'));
@@ -175,12 +176,12 @@ function measures(){
   decoded.hidden=!r?.readable;
   decoded.textContent=r?.readable?'Расшифровка · '+r.readable:''
  }
- $('stats').innerHTML=stat('Якорь, px',fmt(r?.pos))+stat('Зона R4, px',fmt(r?.hit,0))+stat('Геометрия, px',fmt(r?.rect,1))+(r?.preview?stat('Модель в 256²',r.preview.bounds?fmt(r.preview.bounds,0):'Пусто'):stat('Строки',r?.lines.length||'—'));
+ $('stats').innerHTML=stat('Якорь, px',fmt(r?.pos))+stat('Зона клика, px',fmt(r?.hit,0))+stat('Геометрия, px',fmt(r?.rect,1))+(r?.preview?stat('Модель в 256²',r.preview.bounds?fmt(r.preview.bounds,0):'Пусто'):stat('Строки',r?.lines.length||'—'));
  let msg='',cls='';
  if(r&&d){
   const preview=r.preview;
   const modelNote=preview?'3D · '+preview.triangles+' треуг. · групп '+preview.materials+(preview.colors?' · цвета '+preview.colors.slice(0,2).join(', '):'')+(preview.touchesEdge?' · модель касается края превью. Увеличьте Zoom для отдаления.':''):'Приближённый рендер модели';
-  msg=d.font===5?modelNote:d.font===4?d.text:r.resolved!==(r.readable??d.text)&&r.resolved?'После обработки R4 · '+r.resolved:
+  msg=d.font===5?modelNote:d.font===4?d.text:r.resolved!==(r.readable??d.text)&&r.resolved?'После обработки R5-1 · '+r.resolved:
     d.align===2?'Центр · ширина подложки задаётся вторым аргументом TextSize.':'Координаты в пикселях исходного кадра. Масштаб просмотра не влияет на рендер.';
   if(d.selectable&&(r.hit[0]>=r.hit[2]||r.hit[1]>=r.hit[3]))msg='Инвертированный или пустой RECT не реагирует на наведение.';
  }
@@ -358,20 +359,21 @@ $('importfile').onchange=e=>{openFile(e.target.files[0]);e.target.value=''};
 document.ondragover=e=>{if(e.dataTransfer.types.includes('Files'))e.preventDefault()};
 document.ondrop=e=>{if(e.dataTransfer.files.length){e.preventDefault();openFile(e.dataTransfer.files[0])}};
 action('code',()=>{
- modal('Код Pawn','<div class="row"><button id="global">Глобальные</button><button id="player">Персональные</button><select id="pawnApi" aria-label="Pawn API"><option value="openmp">open.mp</option><option value="samp">SA-MP 0.3.7</option></select><span class="spacer"></span><button id="paste">Вставить свой</button></div><textarea id="source" placeholder="TextDrawCreate(…)" spellcheck="false"></textarea><p class="muted" id="pawnNote">Файл UTF-8 · профиль '+esc(S.encoding)+' · прямые вызовы и простые #define. Циклы и функции мода не исполняются.</p><div class="row"><button id="clip">Копировать</button><button id="pwn">Скачать .inc</button><button class="primary" id="read">Импортировать</button></div>');
- let version=0,lastPlayer=false;
- const exportPawn=async player=>{lastPlayer=player;const t=++version;button('global',!player);button('player',player);
-  try{const res=await api('pawn',{scene:S,player,api:$('pawnApi').value});if(t===version){$('source').value=res.code;$('source').scrollTop=0}}
+ modal('Код Pawn','<div class="row"><button id="mixed">Сохранить типы</button><button id="global">Глобальные</button><button id="player">Персональные</button><select id="pawnApi" aria-label="Pawn API"><option value="openmp">open.mp</option><option value="samp">SA-MP 0.3.7</option></select><span class="spacer"></span><button id="paste">Вставить свой</button></div><textarea id="source" placeholder="TextDrawCreate(…)" spellcheck="false"></textarea><p class="muted" id="pawnNote">Файл UTF-8 · профиль '+esc(S.encoding)+' · прямые вызовы и простые #define. Циклы и функции мода не исполняются.</p><div class="row"><button id="clip">Копировать</button><button id="pwn">Скачать .inc</button><button class="primary" id="read">Импортировать</button></div>');
+ let version=0,lastScope="mixed";
+ const exportPawn=async scope=>{lastScope=scope;const t=++version;
+  for(const name of ["mixed","global","player"])button(name,name===scope);
+  try{const res=await api('pawn',{scene:S,scope,player:scope==="player",api:$('pawnApi').value});if(t===version){$('source').value=res.code;$('source').scrollTop=0}}
   catch(e){$('pawnNote').textContent=e.message}
  };
- $('pawnApi').onchange=()=>exportPawn(lastPlayer);
- action('global',()=>exportPawn(false));action('player',()=>exportPawn(true));
- action('paste',()=>{version++;$('source').value='';$('source').focus();button('global',false);button('player',false)});
+ $('pawnApi').onchange=()=>exportPawn(lastScope);
+ for(const scope of ["mixed","global","player"])action(scope,()=>exportPawn(scope));
+ action('paste',()=>{version++;$('source').value='';$('source').focus();button('mixed',false);button('global',false);button('player',false)});
  action('clip',async()=>{await navigator.clipboard.writeText($('source').value);$('clip').textContent='Скопировано'});
  action('pwn',()=>save($('source').value,slug()+'.inc','text/plain;charset=UTF-8'));
- action('read',async()=>{try{await parse($('source').value)}catch(e){$('pawnNote').textContent=e.message}});exportPawn(false)
+ action('read',async()=>{try{await parse($('source').value)}catch(e){$('pawnNote').textContent=e.message}});exportPawn("mixed")
 });
-action('help',()=>modal('TextDraw Lab','<p>Стенд рисует кадр автономно. Для надписей и спрайтов он использует локальные данные SA-MP R4 и GTA SA. Direct3D 9 обрабатывает вершины и текстуры. Запуск игры не требуется.</p>'+fontHelp()+'<p>Модели Font 5 строятся локально. 3D-превью приблизительное, точное совпадение с игрой не подтверждено.</p><p>Перетаскивайте объекты на холсте. Для точного выбора используйте список слоёв. Числа меняются перетягиванием подписей. Alt + перетаскивание двигает холст. Колесо меняет масштаб.</p><pre>G   сетка      B   границы     H   наведение\nF   весь экран    0   вписать    1   пиксель в пиксель\nСтрелки   ±1    Shift   ±10    Alt   ±0.1\nCtrl + Z / Y    отменить / вернуть    Ctrl + D    копия\nCtrl + O    открыть      Ctrl + S    сохранить JSON</pre><p>Локальные данные · '+esc(config.path)+'</p>'));
+action('help',()=>modal('TextDraw Lab','<p>Стенд рисует кадр автономно. Для надписей и спрайтов он использует локальные данные SA-MP R5-1 и GTA SA. Direct3D 9 обрабатывает вершины и текстуры. Запуск игры не требуется.</p>'+fontHelp()+'<p>Модели Font 5 строятся локально. 3D-превью приблизительное, точное совпадение с игрой не подтверждено.</p><p>Перетаскивайте объекты на холсте. Для точного выбора используйте список слоёв. Числа меняются перетягиванием подписей. Alt + перетаскивание двигает холст. Колесо меняет масштаб.</p><pre>G   сетка      B   границы     H   наведение\nF   весь экран    0   вписать    1   пиксель в пиксель\nСтрелки   ±1    Shift   ±10    Alt   ±0.1\nCtrl + Z / Y    отменить / вернуть    Ctrl + D    копия\nCtrl + O    открыть      Ctrl + S    сохранить JSON</pre><p>Локальные данные · '+esc(config.path)+'</p>'));
 action('close',async()=>{remember();await api('quit');document.body.innerHTML='<div class="empty">Стенд остановлен. Вкладку можно закрыть.</div>'});
 window.onunhandledrejection=e=>{toast(e.reason?.message||String(e.reason),8000)};
 async function boot(){

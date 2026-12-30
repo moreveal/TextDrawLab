@@ -10,7 +10,7 @@ import sys
 
 from .localize import source_text, font_warnings
 from .raster import BASE
-from .scene import normalized, SceneError
+from .scene import encoded, normalized, SceneError, text_issues
 
 
 def presets():
@@ -44,14 +44,13 @@ def diagnostics(s, info):
     warnings = font_warnings(s,info)
     for row in info['layers']:
         i = row['id']
-        text = s['layers'][i]['text']
-        if row['bytes'] >= 800:
-            warnings.append(f'#{i} R4 отбросил строку от 800 байт')
-        elif row['text'].startswith('Error:'):
+        layer = s['layers'][i]
+        warnings.extend(f"#{i} {message}" for message in text_issues(encoded(layer, s['encoding'])))
+        if row['text'].startswith('Error:'):
             warnings.append('#%d %s' % (i, row['text']))
 
     if info.get('missing'):
-        warnings.append('Нет текстуры в R4 · ' + ', '.join(info['missing'][:8]))
+        warnings.append('Нет текстуры в R5-1 · ' + ', '.join(info['missing'][:8]))
     warnings.extend(info.get('previewWarnings',[]))
     info['warnings'] = warnings
     return info

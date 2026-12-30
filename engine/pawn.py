@@ -328,7 +328,9 @@ def _quote(label, encoding, index):
 
 
 def dumps(scene: dict, player: bool = False, *, api="openmp") -> str:
-    """Emit a Pawn include fragment, to be placed after a_samp or open.mp."""
+    """Emit a Pawn include fragment after a_samp or open.mp. None preserves scope."""
+    if player is None:
+        return dumps_mixed(scene, api=api)
     if api not in ("openmp", "samp"):
         raise SceneError("api must be openmp or samp")
     omp = api == "openmp"
@@ -381,6 +383,25 @@ def dumps(scene: dict, player: bool = False, *, api="openmp") -> str:
         display.append(f"    {native}{op}{'' if player else 'ForPlayer'}(playerid, {ref});")
     end = ["    return 1;", "}"]
     return "\n".join(lines + end + display + end) + "\n"
+
+
+def dumps_mixed(scene: dict, *, api="openmp") -> str:
+    """Keep global and per-player IDs in separate arrays and preserve each pool's order."""
+    scene = normalized(scene)
+    if any(layer.get("scope", "global") not in ("global", "player") for layer in scene["layers"]):
+        raise SceneError("Each layer scope must be global or player")
+    groups = {
+        scope: dict(scene, layers=[layer for layer in scene["layers"] if layer.get("scope", "global") == scope])
+        for scope in ("global", "player")
+    }
+    parts = [
+        dumps(group, player=scope == "player", api=api)
+        for scope, group in groups.items()
+        if group["layers"]
+    ]
+    if not parts:
+        raise SceneError("The scene contains no TextDraws")
+    return "\n".join(parts)
 
 
 def bake(text: str, encoding="sanltd"):

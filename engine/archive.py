@@ -36,7 +36,7 @@ _KINDS = {'peds': 'ped', 'cars': 'vehicle', **dict.fromkeys(
     ('objs', 'tobj', 'weap', 'hier', 'anim', 'tanm', 'clump'), 'object')}
 _IMG = struct.Struct('<IHH24s')
 _COL = (b'COLL', b'COL2', b'COL3', b'COL4')
-_R4_COLORS = '01f499dc3b9984f98021996539591e80c86bb85773791629e3cc14c08dd30b37'
+_CLIENT_COLORS = '01f499dc3b9984f98021996539591e80c86bb85773791629e3cc14c08dd30b37'
 
 
 def _lines(path):
@@ -170,7 +170,7 @@ class Archive:
                 if len(values) >= count:
                     self._combinations[name.strip()] = values[:count]
 
-        # R4 supplies a 256-entry RGBA table, including paint indices 127–255
+        # The client supplies a 256-entry RGBA table, including paint indices 127–255
         # absent from carcols.dat. Read it strictly as data, without loading a DLL.
         path = self.root / 'samp.dll'
         if path.is_file():
@@ -178,7 +178,7 @@ class Archive:
             start = contents.find(bytes((0, 0, 0, 255, 245, 245, 245, 255, 42, 119, 161, 255)))
             if start != -1:
                 table = contents[start:start + 256 * 4]
-                if sha256(table).hexdigest() == _R4_COLORS:
+                if sha256(table).hexdigest() == _CLIENT_COLORS:
                     self._colors = list(struct.iter_unpack('3Bx', table))
 
     def vehicle_colors(self, model_id: int, colors) -> tuple[int, int, int, int]:

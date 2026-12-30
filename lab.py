@@ -10,7 +10,7 @@ from time import perf_counter
 
 from PIL import Image, ImageChops
 from engine.bench import diagnostics, geometry, read_scene, test_suite
-from engine.scene import GAME, SceneError, normalized
+from engine.scene import GAME, SceneError, encoded, normalized, text_issues
 from engine.raster import Renderer, Library
 from engine.core import model_key
 from engine import pawn
@@ -21,7 +21,7 @@ from engine.profiles import resolve_fonts, describe
 def options():
     version = Path(__file__).with_name('VERSION').read_text(encoding='utf-8').strip()
     p = argparse.ArgumentParser(prog='TextDrawLab',
-        description='Render SA-MP 0.3.7-R4 TextDraws to PNG with a JSON report. TextDrawLab '
+        description='Render SA-MP 0.3.7-R5-1 TextDraws to PNG with a JSON report. TextDrawLab '
                     'reads GTA San Andreas 1.0 US assets without launching the game.')
     p.add_argument('--version', action='version', version=f'%(prog)s {version}')
     commands = p.add_mutually_exclusive_group()
@@ -37,7 +37,7 @@ def options():
     p.add_argument('--player-id', type=int, default=0, help='viewer for static Pawn calls, 0 to 999')
     p.add_argument('--pawn-mode', choices=['layout','replay'],default='layout',help='show creation layouts or replay explicit Show/Hide calls')
     p.add_argument('--hover-target', help='selectable Pawn handle under the cursor after SelectTextDraw')
-    p.add_argument('--export-pawn', choices=['global','player'], help='write a static Pawn include instead of an image')
+    p.add_argument('--export-pawn', choices=['mixed','global','player'], help='write a Pawn include. Mixed preserves global and player scopes')
     p.add_argument('--api', choices=['openmp','samp'],default='openmp',help='API for Pawn export (default openmp)')
     p.add_argument('--game', type=Path, default=Path(os.environ.get('TDLAB_GAME') or GAME),
                    metavar='DIR', help='GTA San Andreas installation directory (can also be set with TDLAB_GAME)')
@@ -285,10 +285,13 @@ def main():
         scene=read_scene(src,notes,player_id=a.player_id,mode=a.pawn_mode,hover_target=a.hover_target)
         if a.encoding:scene['encoding']=a.encoding
         elif Path(src).suffix.lower() in ('.inc','.pwn','.pawn','.txt'):scene['encoding']='sanltd'
+        for index, layer in enumerate(scene['layers']):
+            notes.extend(f'#{index} {issue}' for issue in text_issues(encoded(layer, scene['encoding'])))
         if a.strict and notes:
             emit(dict(ok=False,warnings=notes))
             return 2
-        code=pawn.dumps(scene,player=a.export_pawn=='player',api=a.api)
+        scope = None if a.export_pawn == 'mixed' else a.export_pawn == 'player'
+        code = pawn.dumps(scene, player=scope, api=a.api)
         write_file(dst,code.encode('utf-8'))
         emit(dict(ok=True,file=str(dst),api=a.api,scope=a.export_pawn,layers=len(scene['layers']),warnings=notes))
         return 0

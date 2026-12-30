@@ -1,5 +1,13 @@
 # Release notes
 
+## 1.1.0
+
+- Preview with the SA-MP 0.3.7 R5-1 client routines. Requires an exact match for the supported client and GTA SA 1.0 US executables.
+- Export mixed global and player TextDraws from the CLI or editor. Each pool keeps its own handles and lifecycle helpers.
+- Report TextDraw string and format tag constraints using the encoded bytes.
+
+The R5-1 port matched all 91 saved 2D reference cases. See [R5.md](R5.md) for what the comparison measures.
+
 ## 1.0.0
 
 First portable Windows x64 release of the offline open.mp and SA-MP TextDraw renderer.

@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSET = 'TextDrawLab-win64.zip'
 VERSION = (ROOT / 'VERSION').read_text('utf-8').strip()
 DIRS = ('engine', 'examples', 'reports', 'runtime', 'scenes', 'tests', 'ui')
-FILES = ('AI.md', 'OPENMP.md', 'README.md', 'CHANGELOG.md', 'BUILDING.md', 'THIRD_PARTY.md',
+FILES = ('AI.md', 'OPENMP.md', 'R5.md', 'README.md', 'CHANGELOG.md', 'BUILDING.md', 'THIRD_PARTY.md',
          'RUSTEXT-LICENSE.txt', 'VERSION', 'lab.py', 'TextDrawLab.exe', 'native/raster.dll')
 EXCLUDED = {'.dff', '.asi', '.img', '.gxt', '.ipl', '.txd', '.ifp', '.amx', '.saa', '.dat',
             '.obj', '.pdb', '.log', '.tmp', '.bak', '.pem', '.key', '.env'}

@@ -18,7 +18,7 @@ from .scene import GAME, SceneError, normalized, rgba, transmit, encoded
 
 EXPECTED = {
  'gta_sa.exe':'f01a00ce950fa40ca1ed59df0e789848c6edcf6405456274965885d0929343ac',
- 'samp.dll':'15db80c5c9e02e011f16509d081d1ce7c8526238200814ebc16ba1f4f9ff12ab'
+ 'samp.dll':'b72b5dbe725f81864ca3f78bc7063bda56cc05fc7188af822fa7a754432553a2'
 }
 # Only virtual addresses in the private Unicorn address space.
 STACK=0x20000000
@@ -37,11 +37,13 @@ FONTDATA=0xc718b0
 FONT_SPRITES=0xc71ad0
 HOVER=0x9d1
 ORIGIN=0x9c1
-SPRITE_TABLE=0x1026b3e0
-SPRITE_SLOTS=0x1026b700
-SPRITE_LOAD=0x100b2ce0
-DRAW=0x100b3490
-CONSTRUCTOR=0x100b36f0
+SPRITE_TABLE=0x1026b568
+SPRITE_SLOTS=0x1026b888
+ALLOCATE_SLOT=0x100b2b20
+DRAW_SPRITE_RECT=0x100b2ca0
+SPRITE_LOAD=0x100b2cd0
+DRAW=0x100b3480
+CONSTRUCTOR=0x100b36e0
 FLUSH=0x719840
 SCREEN=0xc17044
 FONTS=['fonts:font2','fonts:font1',None,'pcbtns:up','pcbtns:down','pcbtns:left','pcbtns:right']
@@ -104,7 +106,7 @@ class RenderCPU:
         self.r32=lambda a:unpack('<I',c.mem_read(a,4))[0]
         for name,digest in EXPECTED.items():
             raw=(self.game/name).read_bytes()
-            if sha256(raw).hexdigest()!=digest: raise SceneError(f'{name} не совпадает с проверенной сборкой GTA US 1.0 / SA-MP 0.3.7-R4')
+            if sha256(raw).hexdigest()!=digest: raise SceneError(f'{name} не совпадает с проверенной сборкой GTA US 1.0 / SA-MP 0.3.7-R5-1')
             base,size,sections=image_sections(raw)
             c.mem_map(base,size)
             for address,block in sections:self.put(address,block)
@@ -120,7 +122,7 @@ class RenderCPU:
         c.hook_add(UC_HOOK_CODE,self._rw,begin=STUB,end=STUB+0x70)
         c.hook_add(UC_HOOK_CODE,self._texture,begin=SPRITE_LOAD,end=SPRITE_LOAD)
         c.hook_add(UC_HOOK_MEM_INVALID,self._invalid)
-        for a in (0x71a700,0x719b40,0x727b60,0x100b2cb0):
+        for a in (0x71a700,0x719b40,0x727b60,DRAW_SPRITE_RECT):
             c.hook_add(UC_HOOK_CODE,self._observe,begin=a,end=a)
         self.error=''
         self.textures={}
@@ -132,7 +134,7 @@ class RenderCPU:
         self.put(FONTDATA,read_fonts(font_dat or self.game/'data/fonts.dat'))
         for i,k in enumerate(FONTS):
             if k:self._sprite(i,k)
-        # CHudColours ctor palette, byte-checked against the running R4 profile.
+        # CHudColours ctor palette, for the verified GTA build.
         self.put(0xbab22c,b''.join(bytes((*rgb,255)) for rgb in [(180,25,29),(54,104,44),(50,60,127),
                  (172,203,241),(225,225,225),(0,0,0),(144,98,16),(168,110,252),(150,150,150),
                  (104,15,17),(38,71,31),(226,192,99),(74,90,107),(20,25,200),(255,255,0)]))
@@ -157,11 +159,11 @@ class RenderCPU:
             if 0x71a220<=ret<0x71a5e0:
                 x,y,start,end,spacing=unpack('<ffIIf',self.get(sp+4,20))
                 self.lines.append([x,y,max(0,end-start)])
-        elif a in (0x727b60,0x100b2cb0):
+        elif a in (0x727b60,DRAW_SPRITE_RECT):
             ptr=self.r32(sp+(4 if a==0x727b60 else 8))
             x1,y1,x2,y2=unpack('<4f',self.get(ptr,16))
             self.rect=[x1,y1,x2,y2] if a==0x727b60 else [x1,y2,x2,y1]
-            if a==0x100b2cb0:self.pos=[x1,y2]
+            if a==DRAW_SPRITE_RECT:self.pos=[x1,y2]
     def _invalid(self,c,access,a,n,val,data):
         self.error=f'недоступная область {a:#x}, {n} байт'
         return False
@@ -209,7 +211,7 @@ class RenderCPU:
             if c.reg_read(EIP)!=STOP: raise SceneError('Превышен лимит команд для одной надписи')
         except UcError as ex:
             pc=c.reg_read(EIP)
-            raise SceneError(f'GTA / R4, #{self.index}, {addr:#x} → {pc:#x}: {ex}. {self.error}') from None
+            raise SceneError(f'GTA / R5-1, #{self.index}, {addr:#x} → {pc:#x}: {ex}. {self.error}') from None
         return c.reg_read(EAX)
     def begin(self,w,h,near):
         self.index=-1
@@ -244,7 +246,7 @@ class RenderCPU:
             key=model_key(d)
             if not self.has_texture or not self.has_texture(key):
                 raise SceneError('Не удалось построить текстуру модели из локальных ресурсов')
-            slot=self._call(0x100b2b30)
+            slot=self._call(ALLOCATE_SLOT)
             if slot>=200:raise SceneError('В пуле больше 200 текстур')
             self.w32(OBJ+0x9a3,slot)
             self._sprite(8+slot,key)

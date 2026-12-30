@@ -11,7 +11,7 @@ Run from the portable directory. The default export uses typed font and alignmen
 .\TextDrawLab.exe examples/hud.pwn --export-pawn player --api samp -o out/hud-legacy.inc --strict
 ```
 
-An export converts all input layers to the requested pool. For mixed ownership, keep separate sources or use the original Pawn arrays. Include the output after the matching SDK header. Call the generated helpers listed at the top. Do not combine two exports with the same helper names without renaming them. Model previews and sprites keep their usual client limits.
+Use `--export-pawn mixed` to keep global and per-player layers in separate arrays and preserve the order within each pool. Choose `global` or `player` only when you want to move every layer into that pool. Include the output after the matching SDK header. Call the generated helpers listed at the top. Do not combine two exports with the same helper names without renaming them. Model previews and sprites keep their usual client limits.
 
 ## Check the same global label for three viewers
 
